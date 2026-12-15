@@ -1,0 +1,4279 @@
+{
+  "test_results": [
+    {
+      "name": "eval.tests.test_errcheck.test_exclude_nonexistent_file",
+      "branch": "3b27b965f1d5",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_help_flag",
+      "branch": "3b27b965f1d5",
+      "status": "passed",
+      "extra": {
+        "time": 0.003
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_invalid_flag",
+      "branch": "3b27b965f1d5",
+      "status": "passed",
+      "extra": {
+        "time": 0.003
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_invalid_package_path",
+      "branch": "3b27b965f1d5",
+      "status": "passed",
+      "extra": {
+        "time": 6.133
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_exit_code_unchecked_errors",
+      "branch": "3b27b965f1d5",
+      "status": "failure",
+      "extra": {
+        "time": 15.119
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_mod_flag",
+      "branch": "3b27b965f1d5",
+      "status": "failure",
+      "extra": {
+        "time": 15.016
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_asserts_flag_with_testdata",
+      "branch": "3b27b965f1d5",
+      "status": "failure",
+      "extra": {
+        "time": 15.021
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_exclude_with_comments",
+      "branch": "3b27b965f1d5",
+      "status": "failure",
+      "extra": {
+        "time": 15.019
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_default_prints_relative_paths",
+      "branch": "3b27b965f1d5",
+      "status": "failure",
+      "extra": {
+        "time": 15.015
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_detect_defer_and_goroutine_errors",
+      "branch": "3b27b965f1d5",
+      "status": "failure",
+      "extra": {
+        "time": 15.02
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_ignorepkg_reduces_errors",
+      "branch": "3b27b965f1d5",
+      "status": "failure",
+      "extra": {
+        "time": 15.007
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_exclude_with_valid_file",
+      "branch": "3b27b965f1d5",
+      "status": "failure",
+      "extra": {
+        "time": 15.077
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_output_contains_file_line_col",
+      "branch": "3b27b965f1d5",
+      "status": "failure",
+      "extra": {
+        "time": 15.124
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_detect_unchecked_errors_in_testdata",
+      "branch": "3b27b965f1d5",
+      "status": "failure",
+      "extra": {
+        "time": 15.681
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_ignore_invalid_regex",
+      "branch": "3b27b965f1d5",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_relative_path_from_working_directory",
+      "branch": "3b27b965f1d5",
+      "status": "failure",
+      "extra": {
+        "time": 15.137
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_default_output_format",
+      "branch": "3b27b965f1d5",
+      "status": "failure",
+      "extra": {
+        "time": 16.089
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_blank_flag_with_testdata",
+      "branch": "3b27b965f1d5",
+      "status": "failure",
+      "extra": {
+        "time": 15.785
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_ignoretests_flag",
+      "branch": "3b27b965f1d5",
+      "status": "failure",
+      "extra": {
+        "time": 15.388
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_verbose_prints_function_names",
+      "branch": "3b27b965f1d5",
+      "status": "failure",
+      "extra": {
+        "time": 15.187
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_single_package_path",
+      "branch": "3b27b965f1d5",
+      "status": "failure",
+      "extra": {
+        "time": 15.287
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_excludeonly_disables_defaults",
+      "branch": "3b27b965f1d5",
+      "status": "failure",
+      "extra": {
+        "time": 15.496
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_abspath_prints_absolute_paths",
+      "branch": "3b27b965f1d5",
+      "status": "failure",
+      "extra": {
+        "time": 15.395
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_output_contains_code_snippet",
+      "branch": "3b27b965f1d5",
+      "status": "failure",
+      "extra": {
+        "time": 15.3
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_multiple_errors_reported",
+      "branch": "3b27b965f1d5",
+      "status": "failure",
+      "extra": {
+        "time": 16.599
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_invalid_flag_syntax",
+      "branch": "3b27b965f1d5",
+      "status": "passed",
+      "extra": {
+        "time": 0.195
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_package_loading_error",
+      "branch": "3b27b965f1d5",
+      "status": "passed",
+      "extra": {
+        "time": 0.89
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_default_excludes_apply",
+      "branch": "3b27b965f1d5",
+      "status": "passed",
+      "extra": {
+        "time": 14.178
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_multiple_files_in_package",
+      "branch": "3b27b965f1d5",
+      "status": "passed",
+      "extra": {
+        "time": 13.997
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_testdata_custom_error_types",
+      "branch": "3b27b965f1d5",
+      "status": "passed",
+      "extra": {
+        "time": 13.299
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_verbose_with_abspath",
+      "branch": "3b27b965f1d5",
+      "status": "passed",
+      "extra": {
+        "time": 13.494
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_stderr_only_for_errors",
+      "branch": "3b27b965f1d5",
+      "status": "passed",
+      "extra": {
+        "time": 10.668
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_verbose_output_includes_function_context",
+      "branch": "3b27b965f1d5",
+      "status": "passed",
+      "extra": {
+        "time": 12.112
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_multiple_package_paths",
+      "branch": "3b27b965f1d5",
+      "status": "passed",
+      "extra": {
+        "time": 11.917
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_testdata_recover_calls",
+      "branch": "3b27b965f1d5",
+      "status": "passed",
+      "extra": {
+        "time": 10.536
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_testdata_method_calls",
+      "branch": "3b27b965f1d5",
+      "status": "passed",
+      "extra": {
+        "time": 10.893
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_consistent_output_format",
+      "branch": "3b27b965f1d5",
+      "status": "passed",
+      "extra": {
+        "time": 2.995
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_readfile_detected",
+      "branch": "3b27b965f1d5",
+      "status": "passed",
+      "extra": {
+        "time": 0.416
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_fprintln_detected_with_excludeonly",
+      "branch": "3b27b965f1d5",
+      "status": "passed",
+      "extra": {
+        "time": 0.393
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_large_line_numbers_handled",
+      "branch": "3b27b965f1d5",
+      "status": "passed",
+      "extra": {
+        "time": 0.293
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_blank_and_asserts_combined",
+      "branch": "3b27b965f1d5",
+      "status": "passed",
+      "extra": {
+        "time": 0.188
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_map_index_function_call_detected",
+      "branch": "3b27b965f1d5",
+      "status": "passed",
+      "extra": {
+        "time": 0.11
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_ignore_pattern_deprecated_still_works",
+      "branch": "3b27b965f1d5",
+      "status": "passed",
+      "extra": {
+        "time": 0.121
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_ignoretests_with_verbose",
+      "branch": "3b27b965f1d5",
+      "status": "passed",
+      "extra": {
+        "time": 0.071
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck.test_excludeonly_with_custom_file",
+      "branch": "3b27b965f1d5",
+      "status": "passed",
+      "extra": {
+        "time": 0.134
+      }
+    },
+    {
+      "name": "tests.test_basic_invocation.test_exit_code_invalid_flag",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "tests.test_basic_invocation.test_help_flag_displays_usage",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 0.004
+      }
+    },
+    {
+      "name": "tests.test_asserts_flag.test_asserts_flag_checks_type_assertions",
+      "branch": "33708ad6b0b1",
+      "status": "failure",
+      "extra": {
+        "time": 15.025
+      }
+    },
+    {
+      "name": "tests.test_abspath_flag.test_abspath_default_relative_paths",
+      "branch": "33708ad6b0b1",
+      "status": "failure",
+      "extra": {
+        "time": 15.009
+      }
+    },
+    {
+      "name": "tests.test_blank_flag.test_blank_flag_increases_error_count",
+      "branch": "33708ad6b0b1",
+      "status": "failure",
+      "extra": {
+        "time": 15.009
+      }
+    },
+    {
+      "name": "tests.test_abspath_flag.test_abspath_preserves_error_detection",
+      "branch": "33708ad6b0b1",
+      "status": "failure",
+      "extra": {
+        "time": 15.097
+      }
+    },
+    {
+      "name": "tests.test_core_checking.test_detects_unchecked_recover",
+      "branch": "33708ad6b0b1",
+      "status": "failure",
+      "extra": {
+        "time": 15.285
+      }
+    },
+    {
+      "name": "tests.test_blank_flag.test_blank_default_ignores_blank_assignments",
+      "branch": "33708ad6b0b1",
+      "status": "failure",
+      "extra": {
+        "time": 15.173
+      }
+    },
+    {
+      "name": "tests.test_basic_invocation.test_exit_code_unchecked_errors",
+      "branch": "33708ad6b0b1",
+      "status": "failure",
+      "extra": {
+        "time": 15.084
+      }
+    },
+    {
+      "name": "tests.test_core_checking.test_detects_go_statement_errors",
+      "branch": "33708ad6b0b1",
+      "status": "failure",
+      "extra": {
+        "time": 15.261
+      }
+    },
+    {
+      "name": "tests.test_basic_invocation.test_exit_code_nonexistent_package",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 5.08
+      }
+    },
+    {
+      "name": "tests.test_basic_invocation.test_no_arguments_checks_current_directory",
+      "branch": "33708ad6b0b1",
+      "status": "failure",
+      "extra": {
+        "time": 15.107
+      }
+    },
+    {
+      "name": "tests.test_core_checking.test_detects_tuple_returns",
+      "branch": "33708ad6b0b1",
+      "status": "failure",
+      "extra": {
+        "time": 15.27
+      }
+    },
+    {
+      "name": "tests.test_asserts_flag.test_asserts_flag_with_blank",
+      "branch": "33708ad6b0b1",
+      "status": "failure",
+      "extra": {
+        "time": 15.481
+      }
+    },
+    {
+      "name": "tests.test_core_checking.test_detects_custom_error_types",
+      "branch": "33708ad6b0b1",
+      "status": "failure",
+      "extra": {
+        "time": 15.39
+      }
+    },
+    {
+      "name": "tests.test_basic_invocation.test_exit_code_fewer_errors_with_excludes",
+      "branch": "33708ad6b0b1",
+      "status": "failure",
+      "extra": {
+        "time": 15.111
+      }
+    },
+    {
+      "name": "tests.test_asserts_flag.test_asserts_default_ignores_type_assertions",
+      "branch": "33708ad6b0b1",
+      "status": "failure",
+      "extra": {
+        "time": 15.2
+      }
+    },
+    {
+      "name": "tests.test_core_checking.test_detects_method_errors",
+      "branch": "33708ad6b0b1",
+      "status": "failure",
+      "extra": {
+        "time": 15.294
+      }
+    },
+    {
+      "name": "tests.test_core_checking.test_detects_defer_errors",
+      "branch": "33708ad6b0b1",
+      "status": "failure",
+      "extra": {
+        "time": 15.198
+      }
+    },
+    {
+      "name": "tests.test_blank_flag.test_blank_flag_checks_blank_assignments",
+      "branch": "33708ad6b0b1",
+      "status": "failure",
+      "extra": {
+        "time": 15.554
+      }
+    },
+    {
+      "name": "tests.test_abspath_flag.test_abspath_flag_shows_absolute_paths",
+      "branch": "33708ad6b0b1",
+      "status": "failure",
+      "extra": {
+        "time": 15.192
+      }
+    },
+    {
+      "name": "tests.test_core_checking.test_detects_unchecked_function_errors",
+      "branch": "33708ad6b0b1",
+      "status": "failure",
+      "extra": {
+        "time": 15.109
+      }
+    },
+    {
+      "name": "tests.test_core_checking.test_multiple_errors_same_file",
+      "branch": "33708ad6b0b1",
+      "status": "failure",
+      "extra": {
+        "time": 15.283
+      }
+    },
+    {
+      "name": "tests.test_exclude_flag.test_exclude_missing_file",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 0.299
+      }
+    },
+    {
+      "name": "tests.test_ignore_flag.test_ignore_invalid_regex",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 0.299
+      }
+    },
+    {
+      "name": "tests.test_core_checking.test_detects_stdlib_errors",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 8.013
+      }
+    },
+    {
+      "name": "tests.test_ignore_flag.test_ignore_empty_value",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 7.812
+      }
+    },
+    {
+      "name": "tests.test_exclude_flag.test_exclude_default_includes_builtin",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 7.304
+      }
+    },
+    {
+      "name": "tests.test_exclude_flag.test_excludeonly_without_exclude_file",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 7.199
+      }
+    },
+    {
+      "name": "tests.test_ignore_flag.test_ignore_without_package",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 6.412
+      }
+    },
+    {
+      "name": "tests.test_exclude_flag.test_exclude_file_with_comments_and_blanks",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 7.095
+      }
+    },
+    {
+      "name": "tests.test_exclude_flag.test_exclude_file_with_functions",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 5.343
+      }
+    },
+    {
+      "name": "tests.test_ignore_flag.test_ignore_package_regex",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 5.32
+      }
+    },
+    {
+      "name": "tests.test_exclude_flag.test_exclude_with_excludeonly",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 5.456
+      }
+    },
+    {
+      "name": "tests.test_ignore_flag.test_ignore_multiple_patterns",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 0.541
+      }
+    },
+    {
+      "name": "tests.test_ignorepkg_flag.test_ignorepkg_single_package",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 0.403
+      }
+    },
+    {
+      "name": "tests.test_ignoregenerated_flag.test_ignoregenerated_flag",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 0.416
+      }
+    },
+    {
+      "name": "tests.test_mod_flag.test_mod_vendor",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 0.014
+      }
+    },
+    {
+      "name": "tests.test_ignoregenerated_flag.test_ignoregenerated_default",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 0.394
+      }
+    },
+    {
+      "name": "tests.test_ignorepkg_flag.test_ignorepkg_multiple_packages",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 0.288
+      }
+    },
+    {
+      "name": "tests.test_ignorepkg_flag.test_ignorepkg_nonexistent_package",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 0.218
+      }
+    },
+    {
+      "name": "tests.test_output_format.test_multiple_errors_ordered",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 0.216
+      }
+    },
+    {
+      "name": "tests.test_mod_flag.test_mod_readonly",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 0.319
+      }
+    },
+    {
+      "name": "tests.test_ignorepkg_flag.test_ignorepkg_empty_value",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 0.317
+      }
+    },
+    {
+      "name": "tests.test_mod_flag.test_mod_empty",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 0.297
+      }
+    },
+    {
+      "name": "tests.test_output_format.test_standard_output_format",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 0.301
+      }
+    },
+    {
+      "name": "tests.test_output_format.test_verbose_output_format",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 0.284
+      }
+    },
+    {
+      "name": "tests.test_package_paths.test_invalid_package_path",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 0.081
+      }
+    },
+    {
+      "name": "tests.test_ignoretests_flag.test_ignoretests_reduces_error_count",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 0.602
+      }
+    },
+    {
+      "name": "tests.test_output_format.test_output_contains_source_code",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 0.233
+      }
+    },
+    {
+      "name": "tests.test_ignorepkg_flag.test_ignorepkg_reduces_error_count",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 0.598
+      }
+    },
+    {
+      "name": "tests.test_package_paths.test_single_package_path",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 0.392
+      }
+    },
+    {
+      "name": "tests.test_package_paths.test_absolute_path",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 0.325
+      }
+    },
+    {
+      "name": "tests.test_tags_flag.test_tags_negated",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 0.313
+      }
+    },
+    {
+      "name": "tests.test_tags_flag.test_tags_single_tag",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 0.499
+      }
+    },
+    {
+      "name": "tests.test_output_format.test_output_contains_line_numbers",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 0.398
+      }
+    },
+    {
+      "name": "tests.test_tags_flag.test_tags_multiple_comma_separated",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 0.368
+      }
+    },
+    {
+      "name": "tests.test_tags_flag.test_tags_empty",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 0.367
+      }
+    },
+    {
+      "name": "tests.test_ignoretests_flag.test_ignoretests_default_checks_test_files",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 0.39
+      }
+    },
+    {
+      "name": "tests.test_verbose_flag.test_verbose_flag_includes_function_names",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 0.307
+      }
+    },
+    {
+      "name": "tests.test_tags_flag.test_tags_mixed_separators",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 0.393
+      }
+    },
+    {
+      "name": "tests.test_verbose_flag.test_verbose_flag_shows_stderr_logging",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 0.231
+      }
+    },
+    {
+      "name": "tests.test_verbose_flag.test_verbose_default_output_format",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 0.306
+      }
+    },
+    {
+      "name": "tests.test_ignoretests_flag.test_ignoretests_flag_skips_test_files",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 0.144
+      }
+    },
+    {
+      "name": "tests.test_package_paths.test_relative_path_dot",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 1.361
+      }
+    },
+    {
+      "name": "tests.test_package_paths.test_multiple_package_paths",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 1.746
+      }
+    },
+    {
+      "name": "tests.test_tags_flag.test_tags_multiple_space_separated",
+      "branch": "33708ad6b0b1",
+      "status": "passed",
+      "extra": {
+        "time": 0.109
+      }
+    },
+    {
+      "name": "tests.test_cli_flags.test_no_arguments_analyzes_current_directory",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 3.708
+      }
+    },
+    {
+      "name": "tests.test_build_tags.test_build_tag_or_constraint",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 3.732
+      }
+    },
+    {
+      "name": "tests.test_build_tags.test_single_build_tag_includes_file",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 3.734
+      }
+    },
+    {
+      "name": "tests.test_complex_errors.test_multiple_return_values_unchecked",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 3.761
+      }
+    },
+    {
+      "name": "tests.test_cli_flags.test_error_format_includes_position_and_code",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.1
+      }
+    },
+    {
+      "name": "tests.test_build_tags.test_no_tags_excludes_custom_tagged_files",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.092
+      }
+    },
+    {
+      "name": "tests.test_build_tags.test_mod_flag_with_mod_value",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 3.834
+      }
+    },
+    {
+      "name": "tests.test_complex_errors.test_multiple_return_values_blank_assignment",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.077
+      }
+    },
+    {
+      "name": "tests.test_build_tags.test_build_tag_and_constraint",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.107
+      }
+    },
+    {
+      "name": "tests.test_build_tags.test_nonexistent_package_with_tags",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.01
+      }
+    },
+    {
+      "name": "tests.test_build_tags.test_multiple_tags_comma_separated",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.085
+      }
+    },
+    {
+      "name": "tests.test_build_tags.test_tags_combined_with_verbose_flag",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.083
+      }
+    },
+    {
+      "name": "tests.test_cli_flags.test_blank_and_asserts_combined",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.119
+      }
+    },
+    {
+      "name": "tests.test_complex_errors.test_goroutine_unchecked_errors",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.132
+      }
+    },
+    {
+      "name": "tests.test_build_tags.test_multiple_tag_flag_invocations",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.075
+      }
+    },
+    {
+      "name": "tests.test_build_tags.test_multiple_tags_space_separated",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.084
+      }
+    },
+    {
+      "name": "tests.test_complex_errors.test_defer_unchecked_errors",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.085
+      }
+    },
+    {
+      "name": "tests.test_build_tags.test_multiple_tags_mixed_comma_and_space",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.071
+      }
+    },
+    {
+      "name": "tests.test_build_tags.test_tags_and_mod_combined",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.079
+      }
+    },
+    {
+      "name": "tests.test_cli_flags.test_exclude_flag_filters_specific_functions",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.155
+      }
+    },
+    {
+      "name": "tests.test_build_tags.test_mod_and_tags_flag_order_independence",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.215
+      }
+    },
+    {
+      "name": "tests.test_complex_errors.test_method_receiver_unchecked_errors",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.098
+      }
+    },
+    {
+      "name": "tests.test_build_tags.test_negated_build_tag_excludes_file",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.092
+      }
+    },
+    {
+      "name": "tests.test_build_tags.test_empty_multiple_tags_handling",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.1
+      }
+    },
+    {
+      "name": "tests.test_cli_flags.test_abspath_flag_absolute_paths",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.095
+      }
+    },
+    {
+      "name": "tests.test_cli_flags.test_combination_blank_asserts_verbose_abspath",
+      "branch": "9a7443c9786a",
+      "status": "failure",
+      "extra": {
+        "time": 0.27
+      }
+    },
+    {
+      "name": "tests.test_build_tags.test_empty_tag_value_behaves_as_no_tags",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.062
+      }
+    },
+    {
+      "name": "tests.test_build_tags.test_tag_with_spaces_in_value_rejected",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.076
+      }
+    },
+    {
+      "name": "tests.test_cli_flags.test_abspath_flag_default_relative_paths",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.08
+      }
+    },
+    {
+      "name": "tests.test_complex_errors.test_anonymous_function_unchecked_errors",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.108
+      }
+    },
+    {
+      "name": "tests.test_build_tags.test_mod_readonly_flag",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.085
+      }
+    },
+    {
+      "name": "tests.test_build_tags.test_old_style_build_tag_syntax",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.076
+      }
+    },
+    {
+      "name": "tests.test_cli_flags.test_verbose_flag_function_names_in_output",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.077
+      }
+    },
+    {
+      "name": "tests.test_complex_errors.test_channel_operations_unchecked_errors",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.094
+      }
+    },
+    {
+      "name": "tests.test_build_tags.test_mod_vendor_flag",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.091
+      }
+    },
+    {
+      "name": "tests.test_build_tags.test_tags_with_underscores",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.097
+      }
+    },
+    {
+      "name": "tests.test_cli_flags.test_verbose_flag_default_no_function_names",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.088
+      }
+    },
+    {
+      "name": "tests.test_complex_errors.test_deeply_nested_function_calls",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.091
+      }
+    },
+    {
+      "name": "tests.test_build_tags.test_no_mod_flag_default_behavior",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.095
+      }
+    },
+    {
+      "name": "tests.test_build_tags.test_negated_tag_without_positive_tag",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.071
+      }
+    },
+    {
+      "name": "tests.test_cli_flags.test_blank_flag_detects_blank_assignments",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.079
+      }
+    },
+    {
+      "name": "tests.test_build_tags.test_mod_invalid_value_error",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.012
+      }
+    },
+    {
+      "name": "tests.test_complex_errors.test_context_errors",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.107
+      }
+    },
+    {
+      "name": "tests.test_cli_flags.test_blank_flag_default_ignores_blank_assignments",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.065
+      }
+    },
+    {
+      "name": "tests.test_cli_flags.test_asserts_flag_detects_type_assertions",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.052
+      }
+    },
+    {
+      "name": "tests.test_build_tags.test_tags_flag_with_equals_vs_space",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.17
+      }
+    },
+    {
+      "name": "tests.test_cli_flags.test_asserts_flag_default_ignores_type_assertions",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.04
+      }
+    },
+    {
+      "name": "tests.test_complex_errors.test_multiple_packages_analyzed_together",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.101
+      }
+    },
+    {
+      "name": "tests.test_complex_errors.test_ignorepkg_flag_filters_package",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.067
+      }
+    },
+    {
+      "name": "tests.test_complex_errors.test_flag_combination_blank_and_asserts",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.086
+      }
+    },
+    {
+      "name": "tests.test_complex_errors.test_blank_flag_alone",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.18
+      }
+    },
+    {
+      "name": "tests.test_complex_errors.test_asserts_flag_alone",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.223
+      }
+    },
+    {
+      "name": "tests.test_complex_errors.test_abspath_flag_outputs_absolute_paths",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.057
+      }
+    },
+    {
+      "name": "tests.test_complex_errors.test_exit_code_zero_when_no_errors",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.149
+      }
+    },
+    {
+      "name": "tests.test_complex_errors.test_exit_code_one_when_errors_found",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.099
+      }
+    },
+    {
+      "name": "tests.test_complex_errors.test_very_long_identifiers",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.079
+      }
+    },
+    {
+      "name": "tests.test_complex_errors.test_custom_error_types_value_and_pointer",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.058
+      }
+    },
+    {
+      "name": "tests.test_complex_errors.test_wrapped_errors_with_percent_w",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.082
+      }
+    },
+    {
+      "name": "tests.test_cli_flags.test_multiple_files_as_arguments",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.072
+      }
+    },
+    {
+      "name": "tests.test_cli_flags.test_large_file_with_many_errors",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.089
+      }
+    },
+    {
+      "name": "tests.test_cli_flags.test_package_with_multiple_files",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.225
+      }
+    },
+    {
+      "name": "tests.test_default_exclusions.test_io_pipe_close_with_error_excluded_by_default",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 5.225
+      }
+    },
+    {
+      "name": "tests.test_default_exclusions.test_io_pipe_close_with_error_reported_with_excludeonly",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.291
+      }
+    },
+    {
+      "name": "tests.test_default_exclusions.test_hash_interface_and_maphash_write_reported_with_excludeonly",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 6.683
+      }
+    },
+    {
+      "name": "tests.test_default_exclusions.test_custom_exclude_file_with_comments_and_empty_lines",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.388
+      }
+    },
+    {
+      "name": "tests.test_default_exclusions.test_custom_exclude_without_excludeonly_includes_defaults",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.404
+      }
+    },
+    {
+      "name": "tests.test_default_exclusions.test_excludeonly_with_custom_file_disables_defaults",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.12
+      }
+    },
+    {
+      "name": "tests.test_complex_errors.test_testdata_ignore_tests_flag",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 5.506
+      }
+    },
+    {
+      "name": "tests.test_default_exclusions.test_crypto_rand_and_math_rand_read_excluded_by_default",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 2.019
+      }
+    },
+    {
+      "name": "tests.test_cli_flags.test_ignoretests_flag_skips_test_files",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 12.313
+      }
+    },
+    {
+      "name": "tests.test_default_exclusions.test_fmt_fprintln_stdout_not_excluded_only_stderr",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.109
+      }
+    },
+    {
+      "name": "tests.test_default_exclusions.test_crypto_rand_and_math_rand_read_reported_with_excludeonly",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.151
+      }
+    },
+    {
+      "name": "tests.test_default_exclusions.test_similar_symbol_names_not_matched_by_partial_string",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.149
+      }
+    },
+    {
+      "name": "tests.test_default_exclusions.test_nonexistent_exclude_file_causes_fatal_error",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.003
+      }
+    },
+    {
+      "name": "tests.test_default_exclusions.test_strings_builder_write_methods_excluded_by_default",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.109
+      }
+    },
+    {
+      "name": "tests.test_default_exclusions.test_strings_builder_write_methods_reported_with_excludeonly",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.094
+      }
+    },
+    {
+      "name": "tests.test_default_exclusions.test_exclude_file_with_parentheses_and_dots_in_patterns",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 6.97
+      }
+    },
+    {
+      "name": "tests.test_complex_errors.test_testdata_blank_flag",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.391
+      }
+    },
+    {
+      "name": "tests.test_cli_flags.test_ignoretests_flag_default_checks_test_files",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.38
+      }
+    },
+    {
+      "name": "tests.test_complex_errors.test_exclude_file_filters_patterns",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 8.166
+      }
+    },
+    {
+      "name": "tests.test_default_exclusions.test_fmt_fprint_with_specific_arguments_excluded_by_default",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.115
+      }
+    },
+    {
+      "name": "tests.test_cli_flags.test_ignoregenerated_flag_skips_generated_files",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.093
+      }
+    },
+    {
+      "name": "tests.test_default_exclusions.test_exclude_file_empty_lines_ignored",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.123
+      }
+    },
+    {
+      "name": "tests.test_complex_errors.test_testdata_asserts_flag",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.12
+      }
+    },
+    {
+      "name": "tests.test_complex_errors.test_errors_in_switch_statements",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.094
+      }
+    },
+    {
+      "name": "tests.test_cli_flags.test_ignoregenerated_flag_default_checks_generated_files",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.082
+      }
+    },
+    {
+      "name": "tests.test_default_exclusions.test_all_default_exclusions_in_single_file",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.28
+      }
+    },
+    {
+      "name": "tests.test_default_exclusions.test_fmt_fprint_with_specific_arguments_reported_with_excludeonly",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.111
+      }
+    },
+    {
+      "name": "tests.test_edge_cases.test_type_assertions_with_asserts_flag",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.105
+      }
+    },
+    {
+      "name": "tests.test_complex_errors.test_errors_in_loop_statements",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.109
+      }
+    },
+    {
+      "name": "tests.test_edge_cases.test_recover_assigned_to_blank_identifier",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.076
+      }
+    },
+    {
+      "name": "tests.test_default_exclusions.test_multiple_comment_styles_in_exclude_file",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.158
+      }
+    },
+    {
+      "name": "tests.test_default_exclusions.test_hash_interface_and_maphash_write_excluded_by_default",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.116
+      }
+    },
+    {
+      "name": "tests.test_cli_flags.test_clean_code_exits_zero",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.139
+      }
+    },
+    {
+      "name": "tests.test_edge_cases.test_type_assertions_with_blank_and_asserts",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.109
+      }
+    },
+    {
+      "name": "tests.test_complex_errors.test_errors_in_select_statements",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.132
+      }
+    },
+    {
+      "name": "tests.test_default_exclusions.test_excludeonly_without_exclude_file_disables_all_defaults",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.123
+      }
+    },
+    {
+      "name": "tests.test_cli_flags.test_unchecked_error_exits_one",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.087
+      }
+    },
+    {
+      "name": "tests.test_edge_cases.test_multi_assignment_type_assertions",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.081
+      }
+    },
+    {
+      "name": "tests.test_complex_errors.test_verbose_flag_adds_function_signatures",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.059
+      }
+    },
+    {
+      "name": "tests.test_edge_cases.test_empty_project_no_go_files",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.012
+      }
+    },
+    {
+      "name": "tests.test_exclude_file.test_excludeonly_with_exclude_file",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.123
+      }
+    },
+    {
+      "name": "tests.test_edge_cases.test_many_unchecked_errors_sorted_by_position",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.202
+      }
+    },
+    {
+      "name": "tests.test_cli_flags.test_multiple_unchecked_errors_all_reported",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.088
+      }
+    },
+    {
+      "name": "tests.test_edge_cases.test_mod_flag_vendor_mode",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.107
+      }
+    },
+    {
+      "name": "tests.test_edge_cases.test_syntax_error_in_source",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.068
+      }
+    },
+    {
+      "name": "tests.test_edge_cases.test_excludeonly_without_exclude_file",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.097
+      }
+    },
+    {
+      "name": "tests.test_exclude_file.test_exclude_file_with_various_symbol_formats",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.136
+      }
+    },
+    {
+      "name": "tests.test_default_exclusions.test_fmt_print_functions_excluded_by_default",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.155
+      }
+    },
+    {
+      "name": "tests.test_cli_flags.test_mixed_checked_and_unchecked_errors",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.114
+      }
+    },
+    {
+      "name": "tests.test_edge_cases.test_ignore_flag_with_multiple_patterns",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.145
+      }
+    },
+    {
+      "name": "tests.test_edge_cases.test_default_exclusions_without_excludeonly",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.109
+      }
+    },
+    {
+      "name": "tests.test_exclude_file.test_exclude_file_large_with_many_entries",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.119
+      }
+    },
+    {
+      "name": "tests.test_default_exclusions.test_fmt_print_functions_reported_with_excludeonly",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.175
+      }
+    },
+    {
+      "name": "tests.test_cli_flags.test_verbose_and_abspath_flags_combined",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.149
+      }
+    },
+    {
+      "name": "tests.test_cli_flags.test_invalid_flag_exits_with_error",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.003
+      }
+    },
+    {
+      "name": "tests.test_edge_cases.test_tags_flag_with_spaces",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.246
+      }
+    },
+    {
+      "name": "tests.test_edge_cases.test_verbose_with_abspath",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.103
+      }
+    },
+    {
+      "name": "tests.test_exclude_file.test_excludeonly_with_nonexistent_file_error",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.003
+      }
+    },
+    {
+      "name": "tests.test_edge_cases.test_exclude_file_with_excludeonly",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.118
+      }
+    },
+    {
+      "name": "tests.test_edge_cases.test_invalid_flag_shows_help",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "tests.test_exclude_file.test_exclude_file_comments_only_no_exclusions",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.114
+      }
+    },
+    {
+      "name": "tests.test_default_exclusions.test_bytes_buffer_write_methods_excluded_by_default",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.062
+      }
+    },
+    {
+      "name": "tests.test_exclude_file.test_exclude_file_line_exceeds_scanner_limit",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.003
+      }
+    },
+    {
+      "name": "tests.test_exclude_file.test_exclude_file_blank_lines_between_entries",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.107
+      }
+    },
+    {
+      "name": "tests.test_default_exclusions.test_bytes_buffer_write_methods_reported_with_excludeonly",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.107
+      }
+    },
+    {
+      "name": "tests.test_cli_flags.test_nonexistent_package_path_exits_with_error",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.137
+      }
+    },
+    {
+      "name": "tests.test_edge_cases.test_tags_flag_with_comma",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.172
+      }
+    },
+    {
+      "name": "tests.test_exclude_file.test_basic_exclude_file_exact_matches",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.108
+      }
+    },
+    {
+      "name": "tests.test_exclude_file.test_exclude_file_crlf_line_endings",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.139
+      }
+    },
+    {
+      "name": "tests.test_exclude_file.test_exclude_file_with_comments_and_empty_lines",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.118
+      }
+    },
+    {
+      "name": "tests.test_edge_cases.test_library_package_no_main",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.12
+      }
+    },
+    {
+      "name": "tests.test_exclude_file.test_exclude_file_partial_match_requires_exact",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.235
+      }
+    },
+    {
+      "name": "tests.test_exclude_file.test_exclude_file_empty_comment_lines",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.114
+      }
+    },
+    {
+      "name": "tests.test_exclude_file.test_exclude_file_whitespace_not_trimmed",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.113
+      }
+    },
+    {
+      "name": "tests.test_exclude_file.test_exclude_nonexistent_file_error",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.003
+      }
+    },
+    {
+      "name": "tests.test_exclude_file.test_exclude_file_special_method_symbols",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.109
+      }
+    },
+    {
+      "name": "tests.test_exclude_file.test_exclude_file_very_long_line",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.111
+      }
+    },
+    {
+      "name": "tests.test_exclude_file.test_exclude_file_is_directory_error",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.007
+      }
+    },
+    {
+      "name": "tests.test_exclude_file.test_exclude_file_via_symlink",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.104
+      }
+    },
+    {
+      "name": "tests.test_exclude_file.test_exclude_file_all_errors_excluded_exit_zero",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.098
+      }
+    },
+    {
+      "name": "tests.test_exclude_file.test_exclude_empty_file_no_exclusions",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.128
+      }
+    },
+    {
+      "name": "tests.test_exclude_file.test_exclude_file_case_sensitive_matching",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.087
+      }
+    },
+    {
+      "name": "tests.test_exclude_file.test_exclude_file_single_slash_not_comment",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.098
+      }
+    },
+    {
+      "name": "tests.test_exclude_file.test_exclude_file_absolute_path",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.114
+      }
+    },
+    {
+      "name": "tests.test_exclude_file.test_exclude_file_combined_with_ignore_flag",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.115
+      }
+    },
+    {
+      "name": "tests.test_exclusions.test_default_exclusions_active",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.724
+      }
+    },
+    {
+      "name": "tests.test_exclusions.test_ignore_with_package_and_regex",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.651
+      }
+    },
+    {
+      "name": "tests.test_exclude_file.test_exclude_file_duplicate_entries_handled",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.085
+      }
+    },
+    {
+      "name": "tests.test_exclude_file.test_exclude_file_relative_path_with_parent",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.096
+      }
+    },
+    {
+      "name": "tests.test_exclude_file.test_exclude_file_comments_interspersed_with_entries",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.11
+      }
+    },
+    {
+      "name": "tests.test_exclusions.test_excludeonly_disables_defaults",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.174
+      }
+    },
+    {
+      "name": "tests.test_exclusions.test_ignore_without_package_applies_globally",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.175
+      }
+    },
+    {
+      "name": "tests.test_exclusions.test_exclude_file_with_method_syntax",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.208
+      }
+    },
+    {
+      "name": "tests.test_exclusions.test_ignorepkg_with_double_comma",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.504
+      }
+    },
+    {
+      "name": "tests.test_exclusions.test_ignore_with_special_regex_chars_unescaped",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.005
+      }
+    },
+    {
+      "name": "tests.test_exclusions.test_excludeonly_with_exclude_file",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.492
+      }
+    },
+    {
+      "name": "tests.test_exclusions.test_ignore_comma_separated_multiple_patterns",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.162
+      }
+    },
+    {
+      "name": "tests.test_exclusions.test_ignore_wildcard_pattern",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.106
+      }
+    },
+    {
+      "name": "tests.test_exclusions.test_ignore_invalid_regex_error",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.003
+      }
+    },
+    {
+      "name": "tests.test_exclusions.test_ignorepkg_single_package",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.133
+      }
+    },
+    {
+      "name": "tests.test_exclusions.test_combined_ignorepkg_and_ignore",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.077
+      }
+    },
+    {
+      "name": "tests.test_exclusions.test_multipackage_analysis",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.135
+      }
+    },
+    {
+      "name": "tests.test_exclusions.test_ignorepkg_standard_library_package",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.109
+      }
+    },
+    {
+      "name": "tests.test_gap_filling.test_ignore_flag_with_package_regex_pair",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.104
+      }
+    },
+    {
+      "name": "tests.test_exclusions.test_ignorepkg_multiple_packages",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.099
+      }
+    },
+    {
+      "name": "tests.test_gap_filling.test_ignore_flag_with_multiple_package_regex_pairs",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.102
+      }
+    },
+    {
+      "name": "tests.test_exclusions.test_exclude_file_with_comments",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.163
+      }
+    },
+    {
+      "name": "tests.test_exclusions.test_exclude_nonexistent_file_error",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "tests.test_gap_filling.test_asserts_flag_catches_unchecked_type_assertions",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.103
+      }
+    },
+    {
+      "name": "tests.test_exclusions.test_exclude_with_leading_trailing_whitespace",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.152
+      }
+    },
+    {
+      "name": "tests.test_exclusions.test_excludeonly_with_empty_exclude_file",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.137
+      }
+    },
+    {
+      "name": "tests.test_gap_filling.test_ignore_flag_with_regex_only_no_package",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.106
+      }
+    },
+    {
+      "name": "tests.test_exclusions.test_exit_code_reflects_actual_errors_not_excluded",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.257
+      }
+    },
+    {
+      "name": "tests.test_gap_filling.test_blank_flag_reports_blank_assignments",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.103
+      }
+    },
+    {
+      "name": "tests.test_exclusions.test_ignore_regex_anchor_end_of_line",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.133
+      }
+    },
+    {
+      "name": "tests.test_exclusions.test_ignore_with_complex_alternation_partial_match",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.166
+      }
+    },
+    {
+      "name": "tests.test_exclusions.test_exclude_empty_file",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.159
+      }
+    },
+    {
+      "name": "tests.test_gap_filling.test_ignoregenerated_with_non_generated_file",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.109
+      }
+    },
+    {
+      "name": "tests.test_exclusions.test_default_exclusions_comprehensive_hash_crypto",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.151
+      }
+    },
+    {
+      "name": "tests.test_gap_filling.test_verbose_and_abspath_flags_combined",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.149
+      }
+    },
+    {
+      "name": "tests.test_gap_filling.test_exclude_file_not_found_error",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.004
+      }
+    },
+    {
+      "name": "tests.test_exclusions.test_ignore_regex_case_sensitive",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.121
+      }
+    },
+    {
+      "name": "tests.test_exclusions.test_exclude_file_comments_only",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.117
+      }
+    },
+    {
+      "name": "tests.test_exclusions.test_ignore_with_anchored_alternation",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.119
+      }
+    },
+    {
+      "name": "tests.test_integration_testdata.test_default_finds_all_unchecked_errors",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.164
+      }
+    },
+    {
+      "name": "tests.test_exclusions.test_ignore_regex_dot_wildcard",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.098
+      }
+    },
+    {
+      "name": "tests.test_gap_filling.test_mod_readonly_flag",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.088
+      }
+    },
+    {
+      "name": "tests.test_exclusions.test_excludeonly_reports_normally_excluded_hash_ops",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.2
+      }
+    },
+    {
+      "name": "tests.test_gap_filling.test_mod_vendor_flag",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.147
+      }
+    },
+    {
+      "name": "tests.test_integration_testdata.test_specific_file_locations_reported_correctly",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.17
+      }
+    },
+    {
+      "name": "tests.test_exclusions.test_ignore_empty_string",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.121
+      }
+    },
+    {
+      "name": "tests.test_integration_testdata.test_blank_flag_finds_blank_assignments",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.179
+      }
+    },
+    {
+      "name": "tests.test_gap_filling.test_exclude_list_from_file",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.098
+      }
+    },
+    {
+      "name": "tests.test_integration_testdata.test_method_call_errors_detected",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.175
+      }
+    },
+    {
+      "name": "tests.test_exclusions.test_multiple_ignore_flags_only_last_applies",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.148
+      }
+    },
+    {
+      "name": "tests.test_integration_testdata.test_excluded_functions_not_reported",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.166
+      }
+    },
+    {
+      "name": "tests.test_gap_filling.test_excludeonly_flag_disables_defaults",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.103
+      }
+    },
+    {
+      "name": "tests.test_integration_testdata.test_multifile_package_analysis",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.204
+      }
+    },
+    {
+      "name": "tests.test_gap_filling.test_ignore_flag_invalid_regex_error",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.003
+      }
+    },
+    {
+      "name": "tests.test_integration_testdata.test_asserts_flag_finds_type_assertions_without_ok",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.147
+      }
+    },
+    {
+      "name": "tests.test_integration_testdata.test_map_function_call_errors_detected",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.144
+      }
+    },
+    {
+      "name": "tests.test_exclusions.test_ignorepkg_with_empty_string",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.143
+      }
+    },
+    {
+      "name": "tests.test_integration_testdata.test_fmt_fprintln_stderr_excluded",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.183
+      }
+    },
+    {
+      "name": "tests.test_integration_testdata.test_custom_error_types_detected",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.19
+      }
+    },
+    {
+      "name": "tests.test_output.test_verbose_flag_includes_function_names",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.15
+      }
+    },
+    {
+      "name": "tests.test_integration_testdata.test_recover_builtin_detected",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.169
+      }
+    },
+    {
+      "name": "tests.test_integration_testdata.test_asserts_and_blank_finds_all_type_assertions",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.187
+      }
+    },
+    {
+      "name": "tests.test_integration_testdata.test_embedded_interface_wrapper_detected",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.151
+      }
+    },
+    {
+      "name": "tests.test_integration_testdata.test_exit_code_zero_when_no_errors",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.121
+      }
+    },
+    {
+      "name": "tests.test_output.test_empty_directory_error",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.013
+      }
+    },
+    {
+      "name": "tests.test_output.test_subdirectories_relative_paths",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.1
+      }
+    },
+    {
+      "name": "tests.test_output.test_multiple_errors_all_reported",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.104
+      }
+    },
+    {
+      "name": "tests.test_output.test_default_relative_path_output",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.09
+      }
+    },
+    {
+      "name": "tests.test_output.test_nonexistent_path_error",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.017
+      }
+    },
+    {
+      "name": "tests.test_integration_testdata.test_defer_and_goroutine_errors_detected",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.135
+      }
+    },
+    {
+      "name": "tests.test_integration_testdata.test_embedded_interface_no_false_positives",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.173
+      }
+    },
+    {
+      "name": "tests.test_output.test_error_position_format_file_line_col",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.102
+      }
+    },
+    {
+      "name": "tests.test_output.test_syntax_error_in_go_file",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.067
+      }
+    },
+    {
+      "name": "tests.test_output.test_abspath_flag_produces_absolute_paths",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.099
+      }
+    },
+    {
+      "name": "tests.test_output.test_exit_code_zero_when_no_errors",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.132
+      }
+    },
+    {
+      "name": "tests.test_output.test_exit_code_one_when_errors_found",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.127
+      }
+    },
+    {
+      "name": "tests.test_output.test_very_long_path_handling",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.104
+      }
+    },
+    {
+      "name": "tests.test_output.test_blank_identifier_not_reported_by_default",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.101
+      }
+    },
+    {
+      "name": "tests.test_output.test_exit_code_two_on_fatal_errors",
+      "branch": "9a7443c9786a",
+      "status": "failure",
+      "extra": {
+        "time": 0.162
+      }
+    },
+    {
+      "name": "tests.test_output.test_multiple_package_arguments",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.108
+      }
+    },
+    {
+      "name": "tests.test_output.test_blank_flag_enables_blank_identifier_checking",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.173
+      }
+    },
+    {
+      "name": "tests.test_output.test_special_characters_in_filenames",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.114
+      }
+    },
+    {
+      "name": "tests.test_output.test_parent_directory_reference",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.218
+      }
+    },
+    {
+      "name": "tests.test_output.test_verbose_and_abspath_combined",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.131
+      }
+    },
+    {
+      "name": "tests.test_smoke.test_binary_exists",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.055
+      }
+    },
+    {
+      "name": "tests.test_smoke.test_invalid_flag",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.004
+      }
+    },
+    {
+      "name": "tests.test_output.test_stderr_vs_stdout_usage",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.173
+      }
+    },
+    {
+      "name": "tests.test_output.test_asserts_flag_enables_type_assertion_checking",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.196
+      }
+    },
+    {
+      "name": "tests.test_smoke.test_help_output",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.003
+      }
+    },
+    {
+      "name": "tests.test_output.test_multiple_errors_same_line",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.176
+      }
+    },
+    {
+      "name": "tests.test_smoke.test_no_args_runs",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.116
+      }
+    },
+    {
+      "name": "tests.test_smoke.test_detects_unchecked_error",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.171
+      }
+    },
+    {
+      "name": "tests.test_stress.test_very_long_line_over_1000_chars",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.149
+      }
+    },
+    {
+      "name": "tests.test_stress.test_large_file_1000_plus_lines",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.266
+      }
+    },
+    {
+      "name": "tests.test_stress.test_deeply_nested_packages_10_levels",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.188
+      }
+    },
+    {
+      "name": "tests.test_stress.test_stress_no_truncation_all_errors_reported",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.118
+      }
+    },
+    {
+      "name": "tests.test_stress.test_many_packages_20_packages_simultaneous",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.187
+      }
+    },
+    {
+      "name": "tests.test_stress.test_many_files_in_package_50_files",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.157
+      }
+    },
+    {
+      "name": "tests.test_stress.test_stress_exit_codes_with_many_errors",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.153
+      }
+    },
+    {
+      "name": "tests.test_stress.test_unusual_go_constructs_comprehensive",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.113
+      }
+    },
+    {
+      "name": "tests.test_stress.test_unicode_and_special_characters_in_code",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.094
+      }
+    },
+    {
+      "name": "tests.test_stress.test_deeply_nested_function_calls_20_levels",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.117
+      }
+    },
+    {
+      "name": "tests.test_stress.test_mixed_checked_unchecked_errors_accurate_count",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.082
+      }
+    },
+    {
+      "name": "tests.test_stress.test_stress_single_function_100_statements",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.093
+      }
+    },
+    {
+      "name": "tests.test_stress.test_stress_abspath_flag_with_large_output",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.142
+      }
+    },
+    {
+      "name": "tests.test_stress.test_stress_file_with_syntax_errors_graceful_failure",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.054
+      }
+    },
+    {
+      "name": "tests.test_stress.test_stress_verbose_flag_with_many_errors",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.119
+      }
+    },
+    {
+      "name": "tests.test_output.test_ignoretests_flag_skips_test_files",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 1.013
+      }
+    },
+    {
+      "name": "tests.test_stress.test_stress_combination_abspath_verbose",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.065
+      }
+    },
+    {
+      "name": "tests.test_stress.test_stress_zero_length_file",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.015
+      }
+    },
+    {
+      "name": "tests.test_stress.test_stress_format_consistency_across_large_output",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.465
+      }
+    },
+    {
+      "name": "tests.test_stress.test_stress_very_deeply_nested_scopes",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.082
+      }
+    },
+    {
+      "name": "tests.test_output.test_output_is_sorted_by_position",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.075
+      }
+    },
+    {
+      "name": "tests.test_stress.test_stress_file_with_only_comments",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.012
+      }
+    },
+    {
+      "name": "tests.test_stress.test_empty_package_no_errors_exit_zero",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.117
+      }
+    },
+    {
+      "name": "tests.test_stress.test_stress_nonexistent_file_graceful_failure",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.483
+      }
+    },
+    {
+      "name": "tests.test_stress.test_stress_wildcard_pattern_many_files",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.104
+      }
+    },
+    {
+      "name": "tests.test_output.test_tags_flag_applies_build_constraints",
+      "branch": "9a7443c9786a",
+      "status": "passed",
+      "extra": {
+        "time": 0.148
+      }
+    },
+    {
+      "name": "eval.tests.test_argparse_validation.test_value_flag_accepts_space_and_equals_forms[args_variant1]",
+      "branch": "11c421a3b5f4",
+      "status": "passed",
+      "extra": {
+        "time": 0.003
+      }
+    },
+    {
+      "name": "eval.tests.test_argparse_validation.test_basic_flag_parse_errors_and_exit_codes[args2-2-flag provided but not defined]",
+      "branch": "11c421a3b5f4",
+      "status": "passed",
+      "extra": {
+        "time": 0.004
+      }
+    },
+    {
+      "name": "eval.tests.test_argparse_validation.test_basic_flag_parse_errors_and_exit_codes[args4-2-invalid boolean value \"foo\" for -verbose]",
+      "branch": "11c421a3b5f4",
+      "status": "passed",
+      "extra": {
+        "time": 0.004
+      }
+    },
+    {
+      "name": "eval.tests.test_argparse_validation.test_basic_flag_parse_errors_and_exit_codes[args3-2-flag needs an argument: -exclude]",
+      "branch": "11c421a3b5f4",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_argparse_validation.test_value_flag_accepts_space_and_equals_forms[args_variant0]",
+      "branch": "11c421a3b5f4",
+      "status": "passed",
+      "extra": {
+        "time": 0.003
+      }
+    },
+    {
+      "name": "eval.tests.test_argparse_validation.test_boolean_flags_reject_invalid_explicit_values[form2--abspath]",
+      "branch": "11c421a3b5f4",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_argparse_validation.test_boolean_flags_reject_invalid_explicit_values[form2--asserts]",
+      "branch": "11c421a3b5f4",
+      "status": "passed",
+      "extra": {
+        "time": 0.004
+      }
+    },
+    {
+      "name": "eval.tests.test_argparse_validation.test_boolean_flags_reject_invalid_explicit_values[form2--blank]",
+      "branch": "11c421a3b5f4",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_argparse_validation.test_boolean_flags_reject_invalid_explicit_values[form2--excludeonly]",
+      "branch": "11c421a3b5f4",
+      "status": "passed",
+      "extra": {
+        "time": 0.003
+      }
+    },
+    {
+      "name": "eval.tests.test_argparse_validation.test_boolean_flags_reject_invalid_explicit_values[form2--ignoregenerated]",
+      "branch": "11c421a3b5f4",
+      "status": "passed",
+      "extra": {
+        "time": 0.003
+      }
+    },
+    {
+      "name": "eval.tests.test_argparse_validation.test_boolean_flags_reject_invalid_explicit_values[form2--ignoretests]",
+      "branch": "11c421a3b5f4",
+      "status": "passed",
+      "extra": {
+        "time": 0.003
+      }
+    },
+    {
+      "name": "eval.tests.test_argparse_validation.test_boolean_flags_reject_invalid_explicit_values[form2--verbose]",
+      "branch": "11c421a3b5f4",
+      "status": "passed",
+      "extra": {
+        "time": 0.004
+      }
+    },
+    {
+      "name": "eval.tests.test_argparse_validation.test_boolean_flags_reject_invalid_explicit_values[form0--ignoretests]",
+      "branch": "11c421a3b5f4",
+      "status": "failure",
+      "extra": {
+        "time": 15.153
+      }
+    },
+    {
+      "name": "eval.tests.test_argparse_validation.test_boolean_flags_reject_invalid_explicit_values[form0--asserts]",
+      "branch": "11c421a3b5f4",
+      "status": "failure",
+      "extra": {
+        "time": 15.162
+      }
+    },
+    {
+      "name": "eval.tests.test_argparse_validation.test_boolean_flags_reject_invalid_explicit_values[form1--abspath]",
+      "branch": "11c421a3b5f4",
+      "status": "failure",
+      "extra": {
+        "time": 15.076
+      }
+    },
+    {
+      "name": "eval.tests.test_argparse_validation.test_boolean_flags_reject_invalid_explicit_values[form1--blank]",
+      "branch": "11c421a3b5f4",
+      "status": "failure",
+      "extra": {
+        "time": 15.064
+      }
+    },
+    {
+      "name": "eval.tests.test_argparse_validation.test_basic_flag_parse_errors_and_exit_codes[args0-1-]",
+      "branch": "11c421a3b5f4",
+      "status": "failure",
+      "extra": {
+        "time": 15.05
+      }
+    },
+    {
+      "name": "eval.tests.test_argparse_validation.test_boolean_flags_reject_invalid_explicit_values[form1--ignoregenerated]",
+      "branch": "11c421a3b5f4",
+      "status": "failure",
+      "extra": {
+        "time": 15.054
+      }
+    },
+    {
+      "name": "eval.tests.test_argparse_validation.test_boolean_flags_reject_invalid_explicit_values[form0--excludeonly]",
+      "branch": "11c421a3b5f4",
+      "status": "failure",
+      "extra": {
+        "time": 15.052
+      }
+    },
+    {
+      "name": "eval.tests.test_argparse_validation.test_boolean_flags_reject_invalid_explicit_values[form0--abspath]",
+      "branch": "11c421a3b5f4",
+      "status": "failure",
+      "extra": {
+        "time": 15.02
+      }
+    },
+    {
+      "name": "eval.tests.test_argparse_validation.test_repeatable_flag_ignore_can_be_specified_multiple_times",
+      "branch": "11c421a3b5f4",
+      "status": "failure",
+      "extra": {
+        "time": 15.132
+      }
+    },
+    {
+      "name": "eval.tests.test_argparse_validation.test_comma_list_flag_ignorepkg_accepts_commas",
+      "branch": "11c421a3b5f4",
+      "status": "failure",
+      "extra": {
+        "time": 15.111
+      }
+    },
+    {
+      "name": "eval.tests.test_argparse_validation.test_basic_flag_parse_errors_and_exit_codes[args1-2-flag provided but not defined]",
+      "branch": "11c421a3b5f4",
+      "status": "passed",
+      "extra": {
+        "time": 0.081
+      }
+    },
+    {
+      "name": "eval.tests.test_argparse_validation.test_mod_flag_invalid_value_is_not_a_flag_parse_error_and_exit_code_is_zero",
+      "branch": "11c421a3b5f4",
+      "status": "failure",
+      "extra": {
+        "time": 0.893
+      }
+    },
+    {
+      "name": "eval.tests.test_argparse_validation.test_boolean_flags_reject_invalid_explicit_values[form0--blank]",
+      "branch": "11c421a3b5f4",
+      "status": "failure",
+      "extra": {
+        "time": 15.4
+      }
+    },
+    {
+      "name": "eval.tests.test_argparse_validation.test_boolean_flags_reject_invalid_explicit_values[form1--asserts]",
+      "branch": "11c421a3b5f4",
+      "status": "failure",
+      "extra": {
+        "time": 15.511
+      }
+    },
+    {
+      "name": "eval.tests.test_argparse_validation.test_boolean_flags_reject_invalid_explicit_values[form1--excludeonly]",
+      "branch": "11c421a3b5f4",
+      "status": "failure",
+      "extra": {
+        "time": 15.288
+      }
+    },
+    {
+      "name": "eval.tests.test_argparse_validation.test_boolean_flags_reject_invalid_explicit_values[form1--ignoretests]",
+      "branch": "11c421a3b5f4",
+      "status": "failure",
+      "extra": {
+        "time": 15.186
+      }
+    },
+    {
+      "name": "eval.tests.test_argparse_validation.test_boolean_flags_reject_invalid_explicit_values[form0--ignoregenerated]",
+      "branch": "11c421a3b5f4",
+      "status": "failure",
+      "extra": {
+        "time": 15.37
+      }
+    },
+    {
+      "name": "eval.tests.test_argparse_validation.test_tags_flag_accepts_comma_or_space_separated_values[tag1 tag2]",
+      "branch": "11c421a3b5f4",
+      "status": "failure",
+      "extra": {
+        "time": 15.398
+      }
+    },
+    {
+      "name": "eval.tests.test_argparse_validation.test_boolean_flags_reject_invalid_explicit_values[form0--verbose]",
+      "branch": "11c421a3b5f4",
+      "status": "failure",
+      "extra": {
+        "time": 15.305
+      }
+    },
+    {
+      "name": "eval.tests.test_argparse_validation.test_tags_flag_accepts_comma_or_space_separated_values[tag1,tag2]",
+      "branch": "11c421a3b5f4",
+      "status": "failure",
+      "extra": {
+        "time": 15.703
+      }
+    },
+    {
+      "name": "eval.tests.test_argparse_validation.test_boolean_flags_reject_invalid_explicit_values[form1--verbose]",
+      "branch": "11c421a3b5f4",
+      "status": "failure",
+      "extra": {
+        "time": 15.7
+      }
+    },
+    {
+      "name": "eval.tests.test_argparse_validation.test_flags_can_appear_after_positional_args",
+      "branch": "11c421a3b5f4",
+      "status": "failure",
+      "extra": {
+        "time": 15.489
+      }
+    },
+    {
+      "name": "eval.tests.test_argparse_validation.test_double_dash_stops_flag_parsing_unknown_flag_after_double_dash_is_positional",
+      "branch": "11c421a3b5f4",
+      "status": "failure",
+      "extra": {
+        "time": 0.722
+      }
+    },
+    {
+      "name": "eval.tests.test_argparse_validation.test_empty_value_for_string_flag_via_equals_is_accepted",
+      "branch": "11c421a3b5f4",
+      "status": "failure",
+      "extra": {
+        "time": 12.46
+      }
+    },
+    {
+      "name": "eval.tests.test_config_handling.test_exclude_flag_missing_file_is_fatal",
+      "branch": "f48886c84219",
+      "status": "passed",
+      "extra": {
+        "time": 0.004
+      }
+    },
+    {
+      "name": "eval.tests.test_config_handling.test_exclude_flag_adds_to_default_excludes",
+      "branch": "f48886c84219",
+      "status": "failure",
+      "extra": {
+        "time": 15.127
+      }
+    },
+    {
+      "name": "eval.tests.test_config_handling.test_exclude_file_parsing_skips_comments_and_blank_lines",
+      "branch": "f48886c84219",
+      "status": "failure",
+      "extra": {
+        "time": 15.115
+      }
+    },
+    {
+      "name": "eval.tests.test_config_handling.test_excludeonly_changes_behavior_vs_default",
+      "branch": "f48886c84219",
+      "status": "failure",
+      "extra": {
+        "time": 15.018
+      }
+    },
+    {
+      "name": "eval.tests.test_config_handling.test_exclude_flag_empty_file_ok_and_behaves_like_default",
+      "branch": "f48886c84219",
+      "status": "failure",
+      "extra": {
+        "time": 15.116
+      }
+    },
+    {
+      "name": "eval.tests.test_help_usage.test_each_flag_is_documented[-blank]",
+      "branch": "59bfd1b6df69",
+      "status": "passed",
+      "extra": {
+        "time": 0.003
+      }
+    },
+    {
+      "name": "eval.tests.test_help_usage.test_each_flag_is_documented[-abspath]",
+      "branch": "59bfd1b6df69",
+      "status": "passed",
+      "extra": {
+        "time": 0.004
+      }
+    },
+    {
+      "name": "eval.tests.test_help_usage.test_help_starts_with_usage_line",
+      "branch": "59bfd1b6df69",
+      "status": "passed",
+      "extra": {
+        "time": 0.004
+      }
+    },
+    {
+      "name": "eval.tests.test_help_usage.test_exclude_flag_has_parameter_type",
+      "branch": "59bfd1b6df69",
+      "status": "passed",
+      "extra": {
+        "time": 0.006
+      }
+    },
+    {
+      "name": "eval.tests.test_help_usage.test_help_exit_code_matches_original",
+      "branch": "59bfd1b6df69",
+      "status": "passed",
+      "extra": {
+        "time": 0.003
+      }
+    },
+    {
+      "name": "eval.tests.test_help_usage.test_each_flag_is_documented[-excludeonly]",
+      "branch": "59bfd1b6df69",
+      "status": "passed",
+      "extra": {
+        "time": 0.003
+      }
+    },
+    {
+      "name": "eval.tests.test_help_usage.test_each_flag_is_documented[-ignoregenerated]",
+      "branch": "59bfd1b6df69",
+      "status": "passed",
+      "extra": {
+        "time": 0.003
+      }
+    },
+    {
+      "name": "eval.tests.test_help_usage.test_each_flag_is_documented[-ignoretests]",
+      "branch": "59bfd1b6df69",
+      "status": "passed",
+      "extra": {
+        "time": 0.003
+      }
+    },
+    {
+      "name": "eval.tests.test_help_usage.test_each_flag_is_documented[-tags]",
+      "branch": "59bfd1b6df69",
+      "status": "passed",
+      "extra": {
+        "time": 0.003
+      }
+    },
+    {
+      "name": "eval.tests.test_help_usage.test_mod_flag_has_parameter_type",
+      "branch": "59bfd1b6df69",
+      "status": "passed",
+      "extra": {
+        "time": 0.003
+      }
+    },
+    {
+      "name": "eval.tests.test_help_usage.test_each_flag_is_documented[-exclude]",
+      "branch": "59bfd1b6df69",
+      "status": "passed",
+      "extra": {
+        "time": 0.001
+      }
+    },
+    {
+      "name": "eval.tests.test_help_usage.test_each_flag_is_documented[-asserts]",
+      "branch": "59bfd1b6df69",
+      "status": "passed",
+      "extra": {
+        "time": 0.001
+      }
+    },
+    {
+      "name": "eval.tests.test_help_usage.test_help_has_trailing_newline",
+      "branch": "59bfd1b6df69",
+      "status": "passed",
+      "extra": {
+        "time": 0.001
+      }
+    },
+    {
+      "name": "eval.tests.test_help_usage.test_ignorepkg_flag_has_parameter_type",
+      "branch": "59bfd1b6df69",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_help_usage.test_help_emits_to_stderr_not_stdout",
+      "branch": "59bfd1b6df69",
+      "status": "passed",
+      "extra": {
+        "time": 0.0
+      }
+    },
+    {
+      "name": "eval.tests.test_help_usage.test_each_flag_is_documented[-mod]",
+      "branch": "59bfd1b6df69",
+      "status": "passed",
+      "extra": {
+        "time": 0.001
+      }
+    },
+    {
+      "name": "eval.tests.test_help_usage.test_each_flag_is_documented[-ignorepkg]",
+      "branch": "59bfd1b6df69",
+      "status": "passed",
+      "extra": {
+        "time": 0.001
+      }
+    },
+    {
+      "name": "eval.tests.test_help_usage.test_each_flag_is_documented[-ignore]",
+      "branch": "59bfd1b6df69",
+      "status": "passed",
+      "extra": {
+        "time": 0.001
+      }
+    },
+    {
+      "name": "eval.tests.test_help_usage.test_each_flag_is_documented[-verbose]",
+      "branch": "59bfd1b6df69",
+      "status": "passed",
+      "extra": {
+        "time": 0.001
+      }
+    },
+    {
+      "name": "eval.tests.test_help_usage.test_ignore_and_tags_are_value_flags",
+      "branch": "59bfd1b6df69",
+      "status": "passed",
+      "extra": {
+        "time": 0.001
+      }
+    },
+    {
+      "name": "eval.tests.test_help_usage.test_ignore_is_marked_deprecated",
+      "branch": "59bfd1b6df69",
+      "status": "passed",
+      "extra": {
+        "time": 0.001
+      }
+    },
+    {
+      "name": "eval.tests.test_help_usage.test_mod_description_mentions_go_help_modules",
+      "branch": "59bfd1b6df69",
+      "status": "passed",
+      "extra": {
+        "time": 0.001
+      }
+    },
+    {
+      "name": "eval.tests.test_help_usage.test_help_and_h_outputs_match_exactly",
+      "branch": "59bfd1b6df69",
+      "status": "passed",
+      "extra": {
+        "time": 0.004
+      }
+    },
+    {
+      "name": "eval.tests.test_help_usage.test_help_takes_precedence_over_other_flags",
+      "branch": "59bfd1b6df69",
+      "status": "passed",
+      "extra": {
+        "time": 0.003
+      }
+    },
+    {
+      "name": "eval.tests.test_help_usage.test_unknown_flag_error_message_and_usage_are_printed",
+      "branch": "59bfd1b6df69",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_help_usage.test_help_with_dashdash_still_shows_usage",
+      "branch": "59bfd1b6df69",
+      "status": "passed",
+      "extra": {
+        "time": 4.804
+      }
+    },
+    {
+      "name": "eval.tests.test_help_usage.test_subcommand_like_help_is_treated_as_pkg_and_errors",
+      "branch": "59bfd1b6df69",
+      "status": "passed",
+      "extra": {
+        "time": 4.896
+      }
+    },
+    {
+      "name": "eval.tests.test_subcommands.TestSingleModeOperation.test_flags_are_global",
+      "branch": "c1b383266644",
+      "status": "passed",
+      "extra": {
+        "time": 0.003
+      }
+    },
+    {
+      "name": "eval.tests.test_subcommands.TestNoSubcommands.test_help_shows_no_subcommands",
+      "branch": "c1b383266644",
+      "status": "passed",
+      "extra": {
+        "time": 0.004
+      }
+    },
+    {
+      "name": "eval.tests.test_subcommands.TestSingleModeOperation.test_no_global_vs_local_flag_distinction",
+      "branch": "c1b383266644",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_subcommands.TestNoSubcommandAliases.test_no_subcommand_aliases[add]",
+      "branch": "c1b383266644",
+      "status": "passed",
+      "extra": {
+        "time": 5.137
+      }
+    },
+    {
+      "name": "eval.tests.test_subcommands.TestNoSubcommandAliases.test_no_subcommand_aliases[verify]",
+      "branch": "c1b383266644",
+      "status": "passed",
+      "extra": {
+        "time": 5.127
+      }
+    },
+    {
+      "name": "eval.tests.test_subcommands.TestNoSubcommands.test_no_subcommand_specific_help",
+      "branch": "c1b383266644",
+      "status": "passed",
+      "extra": {
+        "time": 5.142
+      }
+    },
+    {
+      "name": "eval.tests.test_subcommands.TestArgumentParsing.test_flags_can_appear_after_arguments",
+      "branch": "c1b383266644",
+      "status": "passed",
+      "extra": {
+        "time": 5.123
+      }
+    },
+    {
+      "name": "eval.tests.test_subcommands.TestNoSubcommands.test_no_version_subcommand",
+      "branch": "c1b383266644",
+      "status": "passed",
+      "extra": {
+        "time": 5.143
+      }
+    },
+    {
+      "name": "eval.tests.test_subcommands.TestSingleModeOperation.test_runs_without_arguments",
+      "branch": "c1b383266644",
+      "status": "passed",
+      "extra": {
+        "time": 11.417
+      }
+    },
+    {
+      "name": "eval.tests.test_subcommands.TestNoSubcommandAliases.test_no_subcommand_aliases[analyze]",
+      "branch": "c1b383266644",
+      "status": "passed",
+      "extra": {
+        "time": 5.128
+      }
+    },
+    {
+      "name": "eval.tests.test_subcommands.TestNoSubcommandAliases.test_no_subcommand_aliases[list]",
+      "branch": "c1b383266644",
+      "status": "passed",
+      "extra": {
+        "time": 5.111
+      }
+    },
+    {
+      "name": "eval.tests.test_subcommands.TestNoSubcommands.test_no_help_subcommand",
+      "branch": "c1b383266644",
+      "status": "passed",
+      "extra": {
+        "time": 5.06
+      }
+    },
+    {
+      "name": "eval.tests.test_subcommands.TestNoSubcommandAliases.test_no_subcommand_aliases[rm]",
+      "branch": "c1b383266644",
+      "status": "passed",
+      "extra": {
+        "time": 5.026
+      }
+    },
+    {
+      "name": "eval.tests.test_subcommands.TestNoSubcommandAliases.test_no_subcommand_aliases[show]",
+      "branch": "c1b383266644",
+      "status": "passed",
+      "extra": {
+        "time": 0.014
+      }
+    },
+    {
+      "name": "eval.tests.test_subcommands.TestNoSubcommandAliases.test_no_subcommand_aliases[info]",
+      "branch": "c1b383266644",
+      "status": "passed",
+      "extra": {
+        "time": 0.027
+      }
+    },
+    {
+      "name": "eval.tests.test_subcommands.TestNoSubcommandAliases.test_no_subcommand_aliases[ls]",
+      "branch": "c1b383266644",
+      "status": "passed",
+      "extra": {
+        "time": 0.019
+      }
+    },
+    {
+      "name": "eval.tests.test_subcommands.TestNoSubcommandAliases.test_no_subcommand_aliases[run]",
+      "branch": "c1b383266644",
+      "status": "passed",
+      "extra": {
+        "time": 0.015
+      }
+    },
+    {
+      "name": "eval.tests.test_subcommands.TestSingleModeOperation.test_help_flag_works",
+      "branch": "c1b383266644",
+      "status": "passed",
+      "extra": {
+        "time": 0.003
+      }
+    },
+    {
+      "name": "eval.tests.test_subcommands.TestNoSubcommandAliases.test_no_subcommand_aliases[remove]",
+      "branch": "c1b383266644",
+      "status": "passed",
+      "extra": {
+        "time": 0.023
+      }
+    },
+    {
+      "name": "eval.tests.test_subcommands.TestNoSubcommandAliases.test_no_subcommand_aliases[check]",
+      "branch": "c1b383266644",
+      "status": "passed",
+      "extra": {
+        "time": 0.025
+      }
+    },
+    {
+      "name": "eval.tests.test_subcommands.TestNoSubcommandAliases.test_no_subcommand_aliases[init]",
+      "branch": "c1b383266644",
+      "status": "passed",
+      "extra": {
+        "time": 0.018
+      }
+    },
+    {
+      "name": "eval.tests.test_subcommands.TestErrorMessages.test_invalid_flag_error_no_subcommand_suggestion",
+      "branch": "c1b383266644",
+      "status": "passed",
+      "extra": {
+        "time": 0.003
+      }
+    },
+    {
+      "name": "eval.tests.test_subcommands.TestNoSubcommands.test_arbitrary_words_treated_as_package_paths",
+      "branch": "c1b383266644",
+      "status": "passed",
+      "extra": {
+        "time": 0.028
+      }
+    },
+    {
+      "name": "eval.tests.test_subcommands.TestDefaultBehavior.test_default_behavior_processes_current_directory",
+      "branch": "c1b383266644",
+      "status": "passed",
+      "extra": {
+        "time": 6.363
+      }
+    },
+    {
+      "name": "eval.tests.test_subcommands.TestDefaultBehavior.test_explicit_current_directory",
+      "branch": "c1b383266644",
+      "status": "passed",
+      "extra": {
+        "time": 6.362
+      }
+    },
+    {
+      "name": "eval.tests.test_subcommands.TestErrorMessages.test_invalid_package_error_format",
+      "branch": "c1b383266644",
+      "status": "passed",
+      "extra": {
+        "time": 0.016
+      }
+    },
+    {
+      "name": "eval.tests.test_subcommands.TestArgumentParsing.test_flags_before_arguments",
+      "branch": "c1b383266644",
+      "status": "passed",
+      "extra": {
+        "time": 0.019
+      }
+    },
+    {
+      "name": "tests.test_errcheck.TestBasicExecution.test_help_flag",
+      "branch": "58a65076597e",
+      "status": "passed",
+      "extra": {
+        "time": 0.003
+      }
+    },
+    {
+      "name": "tests.test_errcheck.TestExcludeFlag.test_nonexistent_exclude_file",
+      "branch": "58a65076597e",
+      "status": "passed",
+      "extra": {
+        "time": 0.004
+      }
+    },
+    {
+      "name": "tests.test_errcheck.TestBasicExecution.test_h_flag",
+      "branch": "58a65076597e",
+      "status": "passed",
+      "extra": {
+        "time": 0.004
+      }
+    },
+    {
+      "name": "tests.test_errcheck.TestIgnoreTestsFlag.test_ignoretests_flag",
+      "branch": "58a65076597e",
+      "status": "failure",
+      "extra": {
+        "time": 15.174
+      }
+    },
+    {
+      "name": "tests.test_errcheck.TestIgnorepkgFlag.test_ignorepkg_single_package",
+      "branch": "58a65076597e",
+      "status": "failure",
+      "extra": {
+        "time": 15.168
+      }
+    },
+    {
+      "name": "tests.test_errcheck.TestBasicExecution.test_invalid_package",
+      "branch": "58a65076597e",
+      "status": "passed",
+      "extra": {
+        "time": 5.383
+      }
+    },
+    {
+      "name": "tests.test_errcheck.TestBlankFlag.test_blank_flag_detects_blank_assignments",
+      "branch": "58a65076597e",
+      "status": "failure",
+      "extra": {
+        "time": 15.164
+      }
+    },
+    {
+      "name": "tests.test_errcheck.TestAssertsFlag.test_asserts_flag_detects_type_assertions",
+      "branch": "58a65076597e",
+      "status": "failure",
+      "extra": {
+        "time": 15.161
+      }
+    },
+    {
+      "name": "tests.test_errcheck.TestBasicExecution.test_no_unchecked_errors",
+      "branch": "58a65076597e",
+      "status": "failure",
+      "extra": {
+        "time": 15.08
+      }
+    },
+    {
+      "name": "tests.test_errcheck.TestIgnoreFlag.test_ignore_flag_basic",
+      "branch": "58a65076597e",
+      "status": "failure",
+      "extra": {
+        "time": 15.01
+      }
+    },
+    {
+      "name": "tests.test_errcheck.TestExcludeFlag.test_exclude_flag_with_file",
+      "branch": "58a65076597e",
+      "status": "failure",
+      "extra": {
+        "time": 15.019
+      }
+    },
+    {
+      "name": "tests.test_errcheck.TestExcludeonlyFlag.test_excludeonly_flag",
+      "branch": "58a65076597e",
+      "status": "failure",
+      "extra": {
+        "time": 15.109
+      }
+    },
+    {
+      "name": "tests.test_errcheck.TestTagsFlag.test_tags_flag_space_separated",
+      "branch": "58a65076597e",
+      "status": "failure",
+      "extra": {
+        "time": 15.087
+      }
+    },
+    {
+      "name": "tests.test_errcheck.TestBasicExecution.test_testdata_package",
+      "branch": "58a65076597e",
+      "status": "failure",
+      "extra": {
+        "time": 15.196
+      }
+    },
+    {
+      "name": "tests.test_errcheck.TestModFlag.test_mod_flag_readonly",
+      "branch": "58a65076597e",
+      "status": "passed",
+      "extra": {
+        "time": 0.804
+      }
+    },
+    {
+      "name": "tests.test_errcheck.TestOutputFormat.test_errors_on_stderr",
+      "branch": "58a65076597e",
+      "status": "passed",
+      "extra": {
+        "time": 0.199
+      }
+    },
+    {
+      "name": "tests.test_errcheck.TestExitCodes.test_exit_code_2_invalid_flag",
+      "branch": "58a65076597e",
+      "status": "passed",
+      "extra": {
+        "time": 0.003
+      }
+    },
+    {
+      "name": "tests.test_errcheck.TestEdgeCases.test_empty_package",
+      "branch": "58a65076597e",
+      "status": "passed",
+      "extra": {
+        "time": 0.398
+      }
+    },
+    {
+      "name": "tests.test_errcheck.TestEdgeCases.test_no_go_files",
+      "branch": "58a65076597e",
+      "status": "passed",
+      "extra": {
+        "time": 0.396
+      }
+    },
+    {
+      "name": "tests.test_errcheck.TestEdgeCases.test_syntax_error_in_code",
+      "branch": "58a65076597e",
+      "status": "passed",
+      "extra": {
+        "time": 0.805
+      }
+    },
+    {
+      "name": "tests.test_errcheck.TestIgnorepkgFlag.test_ignorepkg_multiple_packages",
+      "branch": "58a65076597e",
+      "status": "passed",
+      "extra": {
+        "time": 4.295
+      }
+    },
+    {
+      "name": "tests.test_errcheck.TestIgnoreFlag.test_ignore_flag_specific_pattern",
+      "branch": "58a65076597e",
+      "status": "passed",
+      "extra": {
+        "time": 6.8
+      }
+    },
+    {
+      "name": "tests.test_errcheck.TestExcludeFlag.test_exclude_with_comments",
+      "branch": "58a65076597e",
+      "status": "passed",
+      "extra": {
+        "time": 7.105
+      }
+    },
+    {
+      "name": "tests.test_errcheck.TestAssertsFlag.test_asserts_flag_testdata",
+      "branch": "58a65076597e",
+      "status": "passed",
+      "extra": {
+        "time": 10.212
+      }
+    },
+    {
+      "name": "tests.test_errcheck.TestAbspathFlag.test_abspath_flag",
+      "branch": "58a65076597e",
+      "status": "passed",
+      "extra": {
+        "time": 9.007
+      }
+    },
+    {
+      "name": "tests.test_errcheck.TestVerboseFlag.test_verbose_flag",
+      "branch": "58a65076597e",
+      "status": "passed",
+      "extra": {
+        "time": 10.235
+      }
+    },
+    {
+      "name": "tests.test_errcheck.TestBasicExecution.test_with_unchecked_errors",
+      "branch": "58a65076597e",
+      "status": "passed",
+      "extra": {
+        "time": 7.118
+      }
+    },
+    {
+      "name": "tests.test_errcheck.TestExitCodes.test_exit_code_1_unchecked_errors",
+      "branch": "58a65076597e",
+      "status": "passed",
+      "extra": {
+        "time": 1.399
+      }
+    },
+    {
+      "name": "tests.test_errcheck.TestBlankFlag.test_blank_flag_testdata",
+      "branch": "58a65076597e",
+      "status": "passed",
+      "extra": {
+        "time": 9.763
+      }
+    },
+    {
+      "name": "tests.test_errcheck.TestConsistentOutput.test_consistent_ordering",
+      "branch": "58a65076597e",
+      "status": "passed",
+      "extra": {
+        "time": 7.445
+      }
+    },
+    {
+      "name": "tests.test_errcheck.TestOutputFormat.test_output_on_stdout",
+      "branch": "58a65076597e",
+      "status": "passed",
+      "extra": {
+        "time": 2.408
+      }
+    },
+    {
+      "name": "tests.test_errcheck.TestMultiplePackages.test_dot_dot_dot_pattern",
+      "branch": "58a65076597e",
+      "status": "passed",
+      "extra": {
+        "time": 1.501
+      }
+    },
+    {
+      "name": "tests.test_errcheck.TestOutputFormat.test_output_format_structure",
+      "branch": "58a65076597e",
+      "status": "passed",
+      "extra": {
+        "time": 2.69
+      }
+    },
+    {
+      "name": "tests.test_errcheck.TestCombinedFlags.test_blank_and_asserts",
+      "branch": "58a65076597e",
+      "status": "passed",
+      "extra": {
+        "time": 1.797
+      }
+    },
+    {
+      "name": "tests.test_errcheck.TestMultiplePackages.test_multiple_package_paths",
+      "branch": "58a65076597e",
+      "status": "passed",
+      "extra": {
+        "time": 0.916
+      }
+    },
+    {
+      "name": "tests.test_errcheck.TestExitCodes.test_exit_code_2_invalid_input",
+      "branch": "58a65076597e",
+      "status": "passed",
+      "extra": {
+        "time": 0.016
+      }
+    },
+    {
+      "name": "tests.test_errcheck.TestConsistentOutput.test_trailing_newline",
+      "branch": "58a65076597e",
+      "status": "passed",
+      "extra": {
+        "time": 0.071
+      }
+    },
+    {
+      "name": "tests.test_errcheck.TestExitCodes.test_exit_code_0_no_errors",
+      "branch": "58a65076597e",
+      "status": "passed",
+      "extra": {
+        "time": 0.084
+      }
+    },
+    {
+      "name": "tests.test_errcheck.TestCombinedFlags.test_multiple_ignore_flags",
+      "branch": "58a65076597e",
+      "status": "passed",
+      "extra": {
+        "time": 0.082
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck_behavior.test_abspath_makes_paths_absolute",
+      "branch": "ce16c3222c63",
+      "status": "skipped",
+      "extra": {
+        "time": 0.0
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck_behavior.test_excludeonly_matches_golden_and_contains_excluded_lines",
+      "branch": "ce16c3222c63",
+      "status": "skipped",
+      "extra": {
+        "time": 0.0
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck_behavior.test_help_exact_output_and_exit_code",
+      "branch": "ce16c3222c63",
+      "status": "passed",
+      "extra": {
+        "time": 0.003
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck_behavior.test_missing_exclude_file_is_reported_and_exit_code_is_two",
+      "branch": "ce16c3222c63",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck_behavior.test_ignoretests_removes_test_file_findings_and_matches_golden",
+      "branch": "ce16c3222c63",
+      "status": "skipped",
+      "extra": {
+        "time": 0.0
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck_behavior.test_exclude_file_filters_specific_function",
+      "branch": "ce16c3222c63",
+      "status": "skipped",
+      "extra": {
+        "time": 0.0
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck_behavior.test_no_args_uses_current_module_and_matches_golden",
+      "branch": "ce16c3222c63",
+      "status": "passed",
+      "extra": {
+        "time": 10.182
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck_behavior.test_check_testdata_matches_golden_output",
+      "branch": "ce16c3222c63",
+      "status": "passed",
+      "extra": {
+        "time": 9.729
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck_behavior.test_invalid_mod_value_reports_error_and_exit_code_is_two",
+      "branch": "ce16c3222c63",
+      "status": "passed",
+      "extra": {
+        "time": 5.617
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck_behavior.test_invalid_package_path_reports_error_and_exit_code_is_two",
+      "branch": "ce16c3222c63",
+      "status": "passed",
+      "extra": {
+        "time": 5.603
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck_externalized.test_ext_exclude_file_and_missing_file_handling",
+      "branch": "a10ff4d7801b",
+      "status": "passed",
+      "extra": {
+        "time": 3.15
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck_externalized.test_ext_tags_build_tags",
+      "branch": "a10ff4d7801b",
+      "status": "passed",
+      "extra": {
+        "time": 3.159
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck_externalized.test_ext_ignore_flag_suppresses_fmt_findings",
+      "branch": "a10ff4d7801b",
+      "status": "passed",
+      "extra": {
+        "time": 3.25
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck_externalized.test_ext_ignoregenerated_module",
+      "branch": "a10ff4d7801b",
+      "status": "passed",
+      "extra": {
+        "time": 3.249
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck_externalized.test_ext_check_testdata_markers_counts[args0-29-0-0]",
+      "branch": "a10ff4d7801b",
+      "status": "failure",
+      "extra": {
+        "time": 15.158
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck_externalized.test_ext_check_testdata_markers_counts[args2-62-25-8]",
+      "branch": "a10ff4d7801b",
+      "status": "failure",
+      "extra": {
+        "time": 15.058
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck_externalized.test_ext_check_testdata_markers_counts[args1-54-25-0]",
+      "branch": "a10ff4d7801b",
+      "status": "failure",
+      "extra": {
+        "time": 15.056
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck_externalized.test_ext_mainCmd_counts_unchecked_markers_in_testdata_package",
+      "branch": "a10ff4d7801b",
+      "status": "failure",
+      "extra": {
+        "time": 15.132
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck_externalized.test_ext_parseFlags_effect_via_behavior_on_testdata_dir[args0-31]",
+      "branch": "a10ff4d7801b",
+      "status": "failure",
+      "extra": {
+        "time": 15.049
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck_externalized.test_ext_parseFlags_effect_via_behavior_on_testdata_dir[args1-64]",
+      "branch": "a10ff4d7801b",
+      "status": "failure",
+      "extra": {
+        "time": 15.134
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck_externalized.test_ext_ignoretests_effect",
+      "branch": "a10ff4d7801b",
+      "status": "passed",
+      "extra": {
+        "time": 7.339
+      }
+    },
+    {
+      "name": "eval.tests.test_errcheck_externalized.test_ext_abspath_prints_absolute_file_paths",
+      "branch": "a10ff4d7801b",
+      "status": "passed",
+      "extra": {
+        "time": 6.795
+      }
+    }
+  ],
+  "error_code": null,
+  "error_details": null,
+  "log": [],
+  "solution_branch": "submission",
+  "test_branches": [
+    "3b27b965f1d5",
+    "33708ad6b0b1",
+    "9a7443c9786a",
+    "11c421a3b5f4",
+    "f48886c84219",
+    "59bfd1b6df69",
+    "c1b383266644",
+    "58a65076597e",
+    "ce16c3222c63",
+    "a10ff4d7801b"
+  ],
+  "test_branch_errors": {},
+  "executable_hash": "d212ff86f737fceb212cdd8f90380f1c14be3e27ce5d286c144ea648959eccb0",
+  "warnings": []
+}

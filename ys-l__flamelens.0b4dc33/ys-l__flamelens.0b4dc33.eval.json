@@ -1,0 +1,2509 @@
+{
+  "test_results": [
+    {
+      "name": "eval.tests.test_advanced_interactions.test_left_right_navigation",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 2.486
+      }
+    },
+    {
+      "name": "eval.tests.test_advanced_interactions.test_up_navigation",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 2.078
+      }
+    },
+    {
+      "name": "eval.tests.test_advanced_interactions.test_ctrl_c_quit",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.939
+      }
+    },
+    {
+      "name": "eval.tests.test_advanced_interactions.test_table_view_sorting",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 2.18
+      }
+    },
+    {
+      "name": "eval.tests.test_advanced_interactions.test_search_input_and_cancel",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 2.44
+      }
+    },
+    {
+      "name": "eval.tests.test_advanced_interactions.test_regex_search",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 2.856
+      }
+    },
+    {
+      "name": "eval.tests.test_advanced_interactions.test_multiple_file_formats",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 2.154
+      }
+    },
+    {
+      "name": "eval.tests.test_advanced_interactions.test_zoom_and_navigation",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 2.708
+      }
+    },
+    {
+      "name": "eval.tests.test_advanced_interactions.test_percentage_display",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.716
+      }
+    },
+    {
+      "name": "eval.tests.test_advanced_interactions.test_nested_stack_navigation",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 2.753
+      }
+    },
+    {
+      "name": "eval.tests.test_advanced_interactions.test_special_characters_in_stacks",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.72
+      }
+    },
+    {
+      "name": "eval.tests.test_advanced_interactions.test_very_long_stack_names",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.762
+      }
+    },
+    {
+      "name": "eval.tests.test_advanced_interactions.test_single_sample",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.725
+      }
+    },
+    {
+      "name": "eval.tests.test_advanced_interactions.test_many_stacks",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.717
+      }
+    },
+    {
+      "name": "eval.tests.test_advanced_interactions.test_mixed_valid_invalid_lines",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.75
+      }
+    },
+    {
+      "name": "eval.tests.test_advanced_interactions.test_zero_samples",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.73
+      }
+    },
+    {
+      "name": "eval.tests.test_advanced_interactions.test_very_large_sample_count",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.714
+      }
+    },
+    {
+      "name": "eval.tests.test_advanced_interactions.test_deep_stack_depth",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.717
+      }
+    },
+    {
+      "name": "eval.tests.test_advanced_interactions.test_unicode_in_stack_names",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.719
+      }
+    },
+    {
+      "name": "eval.tests.test_basic.test_version_flag",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_basic.test_version_short_flag",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.001
+      }
+    },
+    {
+      "name": "eval.tests.test_basic.test_help_flag",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.001
+      }
+    },
+    {
+      "name": "eval.tests.test_basic.test_help_short_flag",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.001
+      }
+    },
+    {
+      "name": "eval.tests.test_basic.test_no_input_error",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.001
+      }
+    },
+    {
+      "name": "eval.tests.test_basic.test_simple_folded_stack_file",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.718
+      }
+    },
+    {
+      "name": "eval.tests.test_basic.test_stdin_input",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_basic.test_comment_lines_ignored",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.722
+      }
+    },
+    {
+      "name": "eval.tests.test_basic.test_empty_lines_ignored",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.727
+      }
+    },
+    {
+      "name": "eval.tests.test_basic.test_invalid_lines_handled",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.722
+      }
+    },
+    {
+      "name": "eval.tests.test_basic.test_metadata_lines_ignored",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.718
+      }
+    },
+    {
+      "name": "eval.tests.test_basic.test_py_spy_format",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.722
+      }
+    },
+    {
+      "name": "eval.tests.test_basic.test_readable_format",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.716
+      }
+    },
+    {
+      "name": "eval.tests.test_basic.test_large_file",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 1.217
+      }
+    },
+    {
+      "name": "eval.tests.test_basic.test_sorted_flag",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.715
+      }
+    },
+    {
+      "name": "eval.tests.test_basic.test_echo_flag_with_file",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.003
+      }
+    },
+    {
+      "name": "eval.tests.test_basic.test_echo_flag_with_stdin",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_basic.test_debug_flag",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.715
+      }
+    },
+    {
+      "name": "eval.tests.test_basic.test_combined_flags",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_basic.test_file_not_found",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.001
+      }
+    },
+    {
+      "name": "eval.tests.test_basic.test_empty_input_file",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.721
+      }
+    },
+    {
+      "name": "eval.tests.test_basic.test_only_comments_input",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.717
+      }
+    },
+    {
+      "name": "eval.tests.test_basic.test_malformed_count",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.87
+      }
+    },
+    {
+      "name": "eval.tests.test_basic.test_empty_stdin",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.004
+      }
+    },
+    {
+      "name": "eval.tests.test_tui_interactions.test_flamegraph_view_displayed",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.72
+      }
+    },
+    {
+      "name": "eval.tests.test_tui_interactions.test_top_view_navigation",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 1.837
+      }
+    },
+    {
+      "name": "eval.tests.test_tui_interactions.test_arrow_key_navigation",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 1.878
+      }
+    },
+    {
+      "name": "eval.tests.test_tui_interactions.test_hjkl_navigation",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 1.925
+      }
+    },
+    {
+      "name": "eval.tests.test_tui_interactions.test_zoom_in_with_enter",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 2.288
+      }
+    },
+    {
+      "name": "eval.tests.test_tui_interactions.test_reset_zoom_with_esc",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 2.902
+      }
+    },
+    {
+      "name": "eval.tests.test_tui_interactions.test_search_with_slash",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 2.814
+      }
+    },
+    {
+      "name": "eval.tests.test_tui_interactions.test_search_like_selected",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 2.084
+      }
+    },
+    {
+      "name": "eval.tests.test_tui_interactions.test_next_match_navigation",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 3.11
+      }
+    },
+    {
+      "name": "eval.tests.test_tui_interactions.test_previous_match_navigation",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 3.365
+      }
+    },
+    {
+      "name": "eval.tests.test_tui_interactions.test_scroll_down_with_f",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 1.821
+      }
+    },
+    {
+      "name": "eval.tests.test_tui_interactions.test_scroll_up_with_b",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 2.078
+      }
+    },
+    {
+      "name": "eval.tests.test_tui_interactions.test_scroll_to_bottom_with_G",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 1.823
+      }
+    },
+    {
+      "name": "eval.tests.test_tui_interactions.test_scroll_to_top_with_g",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 2.079
+      }
+    },
+    {
+      "name": "eval.tests.test_tui_interactions.test_reset_view_with_r",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 2.536
+      }
+    },
+    {
+      "name": "eval.tests.test_tui_interactions.test_quit_with_q",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.714
+      }
+    },
+    {
+      "name": "eval.tests.test_tui_interactions.test_display_filename_in_ui",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.714
+      }
+    },
+    {
+      "name": "eval.tests.test_tui_interactions.test_display_sample_counts",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.714
+      }
+    },
+    {
+      "name": "eval.tests.test_tui_interactions.test_display_key_bindings",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.713
+      }
+    },
+    {
+      "name": "eval.tests.test_tui_interactions.test_display_version_in_ui",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.715
+      }
+    },
+    {
+      "name": "eval.tests.test_tui_interactions.test_display_selected_frame_info",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.715
+      }
+    },
+    {
+      "name": "eval.tests.test_tui_interactions.test_stdin_shows_stdin_label",
+      "branch": "e2bdc309a3c0",
+      "status": "passed",
+      "extra": {
+        "time": 0.001
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_multiple_files_rejected",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.001
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_empty_file_no_crash",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_stdin_with_binary_data",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_whitespace_only_lines",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_deep_stack_depth",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.001
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_negative_count_ignored",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_sorted_flag_with_valid_input",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.001
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_only_comments_no_crash",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_version_flag",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_non_numeric_count_ignored",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_large_valid_count",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_unicode_function_names",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_debug_flag_with_valid_input",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.001
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_single_valid_line",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_help_flag",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_overflow_count_ignored",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_float_count_ignored",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.003
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_stdin_empty",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.003
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_sorted_and_debug_flags_combined",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_mixed_valid_invalid_lines_graceful",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_unknown_flag",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_no_count_ignored",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_long_function_names",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_stdin_with_invalid_lines",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.001
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_duplicate_stacks",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.003
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_count_with_leading_zeros",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_large_input_file",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.007
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_count_at_max_u64",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_trailing_spaces_in_lines",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_very_short_function_name",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.004
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_extremely_long_line",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.004
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_special_chars_in_function_names",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.003
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_tabs_in_data",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_crlf_line_endings",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_single_function_no_stack",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.004
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_stdin_with_sorted_flag",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_empty_function_name",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.003
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_mixed_line_endings",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_zero_count",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.004
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_file_and_stdin_exclusive",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.003
+      }
+    },
+    {
+      "name": "tests.test_harvest.test_fixture_files_exist",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.004
+      }
+    },
+    {
+      "name": "tests.test_harvest.test_expected_json_validity",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "tests.test_harvest.test_fixture_flamegraph_view[py-spy-simple]",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 1.69
+      }
+    },
+    {
+      "name": "tests.test_data_processing.test_malformed_lines_ignored",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 1.913
+      }
+    },
+    {
+      "name": "tests.test_data_processing.test_count_accumulation_same_stack",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 1.932
+      }
+    },
+    {
+      "name": "tests.test_data_processing.test_comments_ignored",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 1.943
+      }
+    },
+    {
+      "name": "tests.test_harvest.test_fixture_top_view[py-spy-simple]",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 1.966
+      }
+    },
+    {
+      "name": "tests.test_harvest.test_py_spy_simple_specific_values",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 1.971
+      }
+    },
+    {
+      "name": "tests.test_data_processing.test_real_world_py_spy_data",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 3.166
+      }
+    },
+    {
+      "name": "tests.test_integration.test_zoom_multiple_levels_deep",
+      "branch": "2b31a0cff240",
+      "status": "failure",
+      "extra": {
+        "time": 10.614
+      }
+    },
+    {
+      "name": "tests.test_harvest.test_fixture_flamegraph_view[invalid-lines]",
+      "branch": "2b31a0cff240",
+      "status": "failure",
+      "extra": {
+        "time": 5.433
+      }
+    },
+    {
+      "name": "tests.test_data_processing.test_tree_structure_shared_prefix",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 1.922
+      }
+    },
+    {
+      "name": "tests.test_harvest.test_invalid_lines_handling",
+      "branch": "2b31a0cff240",
+      "status": "failure",
+      "extra": {
+        "time": 5.266
+      }
+    },
+    {
+      "name": "tests.test_harvest.test_fixture_top_view[invalid-lines]",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 1.972
+      }
+    },
+    {
+      "name": "tests.test_integration.test_sorted_flag_initial_state",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 3.725
+      }
+    },
+    {
+      "name": "tests.test_harvest.test_stdin_input",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 4.002
+      }
+    },
+    {
+      "name": "tests.test_data_processing.test_multiple_top_level_stacks",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 3.152
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_nonexistent_file_error",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.001
+      }
+    },
+    {
+      "name": "tests.test_error_handling.test_binary_file_utf8_error",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "tests.test_data_processing.test_single_stack",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 3.341
+      }
+    },
+    {
+      "name": "tests.test_harvest.test_fixture_top_view[ignore-metadata-lines]",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 1.99
+      }
+    },
+    {
+      "name": "tests.test_integration.test_sorted_debug_flags_combined",
+      "branch": "2b31a0cff240",
+      "status": "failure",
+      "extra": {
+        "time": 6.076
+      }
+    },
+    {
+      "name": "tests.test_harvest.test_sorted_flag",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 2.496
+      }
+    },
+    {
+      "name": "tests.test_data_processing.test_deep_stack_levels",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 1.962
+      }
+    },
+    {
+      "name": "tests.test_data_processing.test_large_recursive_data",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 4.234
+      }
+    },
+    {
+      "name": "tests.test_data_processing.test_sorted_flag_orders_by_count",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 3.569
+      }
+    },
+    {
+      "name": "tests.test_harvest.test_fixture_top_view[recursive]",
+      "branch": "2b31a0cff240",
+      "status": "failure",
+      "extra": {
+        "time": 6.478
+      }
+    },
+    {
+      "name": "tests.test_data_processing.test_stdin_input",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 1.961
+      }
+    },
+    {
+      "name": "tests.test_harvest.test_navigation_in_flamegraph",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 3.681
+      }
+    },
+    {
+      "name": "tests.test_data_processing.test_percentage_precision",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 3.369
+      }
+    },
+    {
+      "name": "tests.test_harvest.test_fixture_flamegraph_view[ignore-metadata-lines]",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 1.774
+      }
+    },
+    {
+      "name": "tests.test_data_processing.test_empty_file_handling",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 2.438
+      }
+    },
+    {
+      "name": "tests.test_harvest.test_ignore_metadata_lines",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 2.293
+      }
+    },
+    {
+      "name": "tests.test_data_processing.test_parent_counts_include_all_children",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 4.594
+      }
+    },
+    {
+      "name": "tests.test_parsing.test_file_input_deep_nested_stack",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 2.051
+      }
+    },
+    {
+      "name": "tests.test_integration.test_zoom_then_search_then_unzoom",
+      "branch": "2b31a0cff240",
+      "status": "failure",
+      "extra": {
+        "time": 22.969
+      }
+    },
+    {
+      "name": "tests.test_harvest.test_fixture_flamegraph_view[recursive]",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 1.738
+      }
+    },
+    {
+      "name": "tests.test_parsing.test_special_characters_in_function_names",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 1.972
+      }
+    },
+    {
+      "name": "tests.test_harvest.test_search_functionality",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 3.472
+      }
+    },
+    {
+      "name": "tests.test_parsing.test_metadata_lines_ignored",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 1.966
+      }
+    },
+    {
+      "name": "tests.test_parsing.test_missing_file_panics",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "tests.test_harvest.test_recursive_stacks",
+      "branch": "2b31a0cff240",
+      "status": "failure",
+      "extra": {
+        "time": 7.141
+      }
+    },
+    {
+      "name": "tests.test_parsing.test_empty_file_handling",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 1.997
+      }
+    },
+    {
+      "name": "tests.test_parsing.test_single_level_no_nesting",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 1.991
+      }
+    },
+    {
+      "name": "tests.test_parsing.test_large_count_values",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 1.983
+      }
+    },
+    {
+      "name": "tests.test_integration.test_navigation_up_at_root_stays_at_root",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 3.201
+      }
+    },
+    {
+      "name": "tests.test_parsing.test_wide_tree_many_siblings",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 2.295
+      }
+    },
+    {
+      "name": "tests.test_parsing.test_invalid_lines_skipped_gracefully",
+      "branch": "2b31a0cff240",
+      "status": "failure",
+      "extra": {
+        "time": 6.27
+      }
+    },
+    {
+      "name": "tests.test_parsing.test_repeated_stack_prefix_aggregation",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 2.033
+      }
+    },
+    {
+      "name": "tests.test_integration.test_table_view_navigation_at_last_row",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 5.372
+      }
+    },
+    {
+      "name": "tests.test_parsing.test_whitespace_only_lines_ignored",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 2.123
+      }
+    },
+    {
+      "name": "tests.test_parsing.test_sorted_flag_changes_order",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 4.233
+      }
+    },
+    {
+      "name": "tests.test_performance.test_wide_tree_1000_siblings_startup",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 2.848
+      }
+    },
+    {
+      "name": "tests.test_parsing.test_debug_flag_shows_timing",
+      "branch": "2b31a0cff240",
+      "status": "failure",
+      "extra": {
+        "time": 6.077
+      }
+    },
+    {
+      "name": "tests.test_parsing.test_navigation_cursor_movement",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 4.297
+      }
+    },
+    {
+      "name": "tests.test_performance.test_many_unique_stacks_10000_lines",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 2.881
+      }
+    },
+    {
+      "name": "tests.test_integration.test_navigation_left_with_no_left_sibling",
+      "branch": "2b31a0cff240",
+      "status": "failure",
+      "extra": {
+        "time": 17.431
+      }
+    },
+    {
+      "name": "tests.test_performance.test_deep_stack_250_levels_startup",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 2.812
+      }
+    },
+    {
+      "name": "tests.test_parsing.test_real_pyspy_data",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 1.933
+      }
+    },
+    {
+      "name": "tests.test_performance.test_echo_with_sorted_large_dataset",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.038
+      }
+    },
+    {
+      "name": "tests.test_integration.test_reset_button_clears_state",
+      "branch": "2b31a0cff240",
+      "status": "failure",
+      "extra": {
+        "time": 23.662
+      }
+    },
+    {
+      "name": "tests.test_parsing.test_very_long_function_names",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 1.978
+      }
+    },
+    {
+      "name": "tests.test_performance.test_large_sample_counts_billions",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 2.829
+      }
+    },
+    {
+      "name": "tests.test_parsing.test_readable_data_comment_visualization",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 1.93
+      }
+    },
+    {
+      "name": "tests.test_parsing.test_zero_count_accepted",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 2.053
+      }
+    },
+    {
+      "name": "tests.test_performance.test_deep_and_wide_combined",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 2.788
+      }
+    },
+    {
+      "name": "tests.test_smoke.test_version",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "tests.test_integration.test_search_no_matches_shows_message",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 8.149
+      }
+    },
+    {
+      "name": "tests.test_performance.test_mixed_depth_stacks",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 2.822
+      }
+    },
+    {
+      "name": "tests.test_parsing.test_recursive_stacks",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 1.944
+      }
+    },
+    {
+      "name": "tests.test_tui_additional.test_quit_with_ctrl_c",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 2.321
+      }
+    },
+    {
+      "name": "tests.test_tui_additional.test_table_enter_searches_selected_row",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 3.454
+      }
+    },
+    {
+      "name": "tests.test_tui_additional.test_debug_mode_toggle",
+      "branch": "2b31a0cff240",
+      "status": "failure",
+      "extra": {
+        "time": 8.61
+      }
+    },
+    {
+      "name": "tests.test_tui_additional.test_table_sort_by_own",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 3.386
+      }
+    },
+    {
+      "name": "tests.test_tui_additional.test_table_page_down_and_up",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 4.287
+      }
+    },
+    {
+      "name": "tests.test_performance.test_zoom_into_heavily_nested_area",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 9.669
+      }
+    },
+    {
+      "name": "tests.test_smoke.test_help",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 0.001
+      }
+    },
+    {
+      "name": "tests.test_integration.test_table_sort_by_own_then_navigate",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 6.76
+      }
+    },
+    {
+      "name": "tests.test_tui_additional.test_invalid_regex_error_message",
+      "branch": "2b31a0cff240",
+      "status": "failure",
+      "extra": {
+        "time": 13.68
+      }
+    },
+    {
+      "name": "tests.test_tui_additional.test_search_escape_cancels_without_applying",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 3.968
+      }
+    },
+    {
+      "name": "tests.test_tui_additional.test_table_sort_by_total",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 3.073
+      }
+    },
+    {
+      "name": "tests.test_tui_display.test_initial_display_py_spy_simple",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 2.665
+      }
+    },
+    {
+      "name": "tests.test_tui_additional.test_empty_search_clears_pattern",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 3.312
+      }
+    },
+    {
+      "name": "tests.test_tui_additional.test_navigation_up_at_boundary",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 2.845
+      }
+    },
+    {
+      "name": "tests.test_integration.test_search_next_previous_navigation",
+      "branch": "2b31a0cff240",
+      "status": "failure",
+      "extra": {
+        "time": 21.786
+      }
+    },
+    {
+      "name": "tests.test_tui_additional.test_navigation_left_at_boundary",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 2.852
+      }
+    },
+    {
+      "name": "tests.test_performance.test_table_view_with_thousands_of_rows",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 11.578
+      }
+    },
+    {
+      "name": "tests.test_tui_display.test_navigation_and_selection",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 3.662
+      }
+    },
+    {
+      "name": "tests.test_tui_display.test_zoom_functionality",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 4.233
+      }
+    },
+    {
+      "name": "tests.test_tui_additional.test_search_with_no_matches",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 3.743
+      }
+    },
+    {
+      "name": "tests.test_tui_display.test_search_mode_empty",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 4.006
+      }
+    },
+    {
+      "name": "tests.test_performance.test_sorted_flag_with_large_input",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 3.192
+      }
+    },
+    {
+      "name": "tests.test_tui_display.test_search_typing",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 4.762
+      }
+    },
+    {
+      "name": "tests.test_tui_display.test_readable_format",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 2.824
+      }
+    },
+    {
+      "name": "tests.test_tui_display.test_sorted_flag",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 2.568
+      }
+    },
+    {
+      "name": "tests.test_tui_display.test_search_results",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 5.129
+      }
+    },
+    {
+      "name": "tests.test_integration.test_freeze_mode_toggle",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 4.685
+      }
+    },
+    {
+      "name": "tests.test_tui_display.test_debug_flag",
+      "branch": "2b31a0cff240",
+      "status": "failure",
+      "extra": {
+        "time": 8.105
+      }
+    },
+    {
+      "name": "tests.test_tui_display.test_hjkl_navigation",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 4.485
+      }
+    },
+    {
+      "name": "tests.test_tui_display.test_table_view",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 5.933
+      }
+    },
+    {
+      "name": "tests.test_tui_display.test_deep_recursive_stacks",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 2.595
+      }
+    },
+    {
+      "name": "tests.test_parsing.test_file_input_simple_stack",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 1.872
+      }
+    },
+    {
+      "name": "tests.test_tui_display.test_frame_search_with_hash",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 4.256
+      }
+    },
+    {
+      "name": "tests.test_tui_additional.test_table_reset_with_r",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 3.873
+      }
+    },
+    {
+      "name": "tests.test_tui_display.test_reset_after_zoom",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 5.063
+      }
+    },
+    {
+      "name": "tests.test_tui_navigation.test_navigation_down_twice",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 3.036
+      }
+    },
+    {
+      "name": "tests.test_tui_display.test_table_sorting",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 4.199
+      }
+    },
+    {
+      "name": "tests.test_tui_navigation.test_navigation_down_j",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 2.789
+      }
+    },
+    {
+      "name": "tests.test_tui_navigation.test_zoom_in_and_reset",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 4.751
+      }
+    },
+    {
+      "name": "tests.test_tui_navigation.test_navigation_up_k",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 3.87
+      }
+    },
+    {
+      "name": "tests.test_tui_display.test_search_next_result",
+      "branch": "2b31a0cff240",
+      "status": "failure",
+      "extra": {
+        "time": 17.771
+      }
+    },
+    {
+      "name": "tests.test_tui_navigation.test_navigation_left_right_siblings",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 4.747
+      }
+    },
+    {
+      "name": "tests.test_tui_navigation.test_initial_screen",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 1.97
+      }
+    },
+    {
+      "name": "tests.test_tui_navigation.test_tab_toggle_to_table_view",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 2.931
+      }
+    },
+    {
+      "name": "tests.test_tui_navigation.test_search_hash_selected_frame",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 5.549
+      }
+    },
+    {
+      "name": "tests.test_tui_navigation.test_search_mode_slash",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 5.3
+      }
+    },
+    {
+      "name": "tests.test_tui_navigation.test_table_sort_by_total",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 3.996
+      }
+    },
+    {
+      "name": "tests.test_tui_navigation.test_table_navigation_down",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 3.375
+      }
+    },
+    {
+      "name": "tests.test_integration.test_table_view_page_navigation",
+      "branch": "2b31a0cff240",
+      "status": "failure",
+      "extra": {
+        "time": 8.916
+      }
+    },
+    {
+      "name": "tests.test_tui_navigation.test_arrow_key_down",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 2.874
+      }
+    },
+    {
+      "name": "tests.test_tui_navigation.test_reset_command_r",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 6.107
+      }
+    },
+    {
+      "name": "tests.test_tui_navigation.test_scroll_to_top_g",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 2.637
+      }
+    },
+    {
+      "name": "tests.test_tui_navigation.test_page_down_f",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 3.373
+      }
+    },
+    {
+      "name": "tests.test_tui_navigation.test_arrow_key_up",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 3.362
+      }
+    },
+    {
+      "name": "tests.test_tui_navigation.test_page_up_b",
+      "branch": "2b31a0cff240",
+      "status": "failure",
+      "extra": {
+        "time": 12.288
+      }
+    },
+    {
+      "name": "tests.test_tui_navigation.test_search_next_n",
+      "branch": "2b31a0cff240",
+      "status": "failure",
+      "extra": {
+        "time": 13.667
+      }
+    },
+    {
+      "name": "tests.test_tui_navigation.test_tab_toggle_back_to_flamegraph",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 3.649
+      }
+    },
+    {
+      "name": "tests.test_tui_navigation.test_scroll_to_bottom_G",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 3.612
+      }
+    },
+    {
+      "name": "tests.test_tui_navigation.test_search_escape_cancels",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 4.739
+      }
+    },
+    {
+      "name": "tests.test_performance.test_deep_navigation_traverse_entire_stack",
+      "branch": "2b31a0cff240",
+      "status": "failure",
+      "extra": {
+        "time": 93.05
+      }
+    },
+    {
+      "name": "tests.test_tui_navigation.test_search_previous_N",
+      "branch": "2b31a0cff240",
+      "status": "failure",
+      "extra": {
+        "time": 14.604
+      }
+    },
+    {
+      "name": "tests.test_tui_navigation.test_quit_with_q",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 2.064
+      }
+    },
+    {
+      "name": "tests.test_tui_navigation.test_search_submit_and_match",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 5.183
+      }
+    },
+    {
+      "name": "tests.test_performance.test_search_on_large_input_many_matches",
+      "branch": "2b31a0cff240",
+      "status": "passed",
+      "extra": {
+        "time": 6.151
+      }
+    },
+    {
+      "name": "eval.tests.test_args_parsing.test_dash_prefixed_filename_without_double_dash_is_rejected_as_flag",
+      "branch": "243a7e2e42de",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_args_parsing.test_unknown_flag_errors[args2-expected2]",
+      "branch": "243a7e2e42de",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_args_parsing.test_version_exits_zero_and_ignores_other_args_after_it",
+      "branch": "243a7e2e42de",
+      "status": "passed",
+      "extra": {
+        "time": 0.007
+      }
+    },
+    {
+      "name": "eval.tests.test_args_parsing.test_double_dash_makes_following_dashed_token_positional_and_then_panics_on_missing_file",
+      "branch": "243a7e2e42de",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_args_parsing.test_boolean_flags_reject_attached_value_equals[--debug]",
+      "branch": "243a7e2e42de",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_args_parsing.test_boolean_flags_reject_attached_value_equals[--sorted]",
+      "branch": "243a7e2e42de",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_args_parsing.test_unknown_flag_errors[args0-expected0]",
+      "branch": "243a7e2e42de",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_args_parsing.test_boolean_flags_reject_attached_value_equals[--echo]",
+      "branch": "243a7e2e42de",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_args_parsing.test_unknown_flag_errors[args1-expected1]",
+      "branch": "243a7e2e42de",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_args_parsing.test_too_many_positionals_errors",
+      "branch": "243a7e2e42de",
+      "status": "passed",
+      "extra": {
+        "time": 0.009
+      }
+    },
+    {
+      "name": "eval.tests.test_args_parsing.test_sorted_without_filename_errors_nonzero",
+      "branch": "243a7e2e42de",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_args_parsing.test_stdin_without_filename_errors_nonzero",
+      "branch": "243a7e2e42de",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_args_parsing.test_misc_argument_validation_cases[args0-2-expected_substrings0]",
+      "branch": "243a7e2e42de",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_args_parsing.test_misc_argument_validation_cases[args1-2-expected_substrings1]",
+      "branch": "243a7e2e42de",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_args_parsing.test_misc_argument_validation_cases[args2-1-expected_substrings2]",
+      "branch": "243a7e2e42de",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_help_output.test_help_has_usage_line",
+      "branch": "f58c97c060f1",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_help_output.test_help_documents_flags[--echo-Print data to stdout on exit]",
+      "branch": "f58c97c060f1",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_help_output.test_help_has_arguments_section",
+      "branch": "f58c97c060f1",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_help_output.test_help_documents_flags[--help-Print help]",
+      "branch": "f58c97c060f1",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_help_output.test_help_documents_flags[--debug-Show debug info]",
+      "branch": "f58c97c060f1",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_help_output.test_help_has_options_section",
+      "branch": "f58c97c060f1",
+      "status": "passed",
+      "extra": {
+        "time": 0.005
+      }
+    },
+    {
+      "name": "eval.tests.test_help_output.test_help_goes_to_stdout",
+      "branch": "f58c97c060f1",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_help_output.test_help_documents_flags[--sorted-Whether to sort the stacks by time spent]",
+      "branch": "f58c97c060f1",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_help_output.test_help_mentions_filename_argument",
+      "branch": "f58c97c060f1",
+      "status": "passed",
+      "extra": {
+        "time": 0.004
+      }
+    },
+    {
+      "name": "eval.tests.test_help_output.test_help_exit_code_zero",
+      "branch": "f58c97c060f1",
+      "status": "passed",
+      "extra": {
+        "time": 0.005
+      }
+    },
+    {
+      "name": "eval.tests.test_help_output.test_help_trailing_newline",
+      "branch": "f58c97c060f1",
+      "status": "passed",
+      "extra": {
+        "time": 0.001
+      }
+    },
+    {
+      "name": "eval.tests.test_help_output.test_help_line_indentation_for_sections",
+      "branch": "f58c97c060f1",
+      "status": "passed",
+      "extra": {
+        "time": 0.001
+      }
+    },
+    {
+      "name": "eval.tests.test_help_output.test_help_includes_short_flags",
+      "branch": "f58c97c060f1",
+      "status": "passed",
+      "extra": {
+        "time": 0.001
+      }
+    },
+    {
+      "name": "eval.tests.test_help_output.test_h_equals_help_exact_output",
+      "branch": "f58c97c060f1",
+      "status": "passed",
+      "extra": {
+        "time": 0.005
+      }
+    },
+    {
+      "name": "eval.tests.test_help_output.test_double_dash_treats_help_as_filename_and_errors",
+      "branch": "f58c97c060f1",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_help_output.test_help_precedence_over_other_flags_exact_output",
+      "branch": "f58c97c060f1",
+      "status": "passed",
+      "extra": {
+        "time": 0.003
+      }
+    },
+    {
+      "name": "eval.tests.test_help_output.test_help_documents_flags[--version-Print version]",
+      "branch": "f58c97c060f1",
+      "status": "passed",
+      "extra": {
+        "time": 0.001
+      }
+    },
+    {
+      "name": "eval.tests.test_no_io_applicable.test_no_io_tests_applicable_documented",
+      "branch": "ecf1df4235cd",
+      "status": "passed",
+      "extra": {
+        "time": 0.001
+      }
+    },
+    {
+      "name": "eval.tests.test_interactive_tmux.test_basic_navigation_keys_do_not_crash[h]",
+      "branch": "234d7fd8087e",
+      "status": "skipped",
+      "extra": {
+        "time": 0.001
+      }
+    },
+    {
+      "name": "eval.tests.test_input_and_flags.test_flags_do_not_hang_in_stdin_mode[args1]",
+      "branch": "234d7fd8087e",
+      "status": "passed",
+      "extra": {
+        "time": 0.005
+      }
+    },
+    {
+      "name": "eval.tests.test_interactive_tmux.test_basic_navigation_keys_do_not_crash[Left]",
+      "branch": "234d7fd8087e",
+      "status": "skipped",
+      "extra": {
+        "time": 0.003
+      }
+    },
+    {
+      "name": "eval.tests.test_input_and_flags.test_metadata_lines_ignored_or_wouldblock",
+      "branch": "234d7fd8087e",
+      "status": "passed",
+      "extra": {
+        "time": 0.006
+      }
+    },
+    {
+      "name": "eval.tests.test_input_and_flags.test_stdin_without_echo_produces_no_stdout",
+      "branch": "234d7fd8087e",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_cli_snapshots.test_help_exact_snapshot",
+      "branch": "234d7fd8087e",
+      "status": "passed",
+      "extra": {
+        "time": 0.004
+      }
+    },
+    {
+      "name": "eval.tests.test_interactive_tmux.test_basic_navigation_keys_do_not_crash[k]",
+      "branch": "234d7fd8087e",
+      "status": "skipped",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_input_and_flags.test_flags_do_not_hang_in_stdin_mode[args3]",
+      "branch": "234d7fd8087e",
+      "status": "passed",
+      "extra": {
+        "time": 0.003
+      }
+    },
+    {
+      "name": "eval.tests.test_cli_snapshots.test_unknown_flag_errors",
+      "branch": "234d7fd8087e",
+      "status": "passed",
+      "extra": {
+        "time": 0.006
+      }
+    },
+    {
+      "name": "eval.tests.test_input_and_flags.test_empty_input_errors_or_wouldblock",
+      "branch": "234d7fd8087e",
+      "status": "passed",
+      "extra": {
+        "time": 0.005
+      }
+    },
+    {
+      "name": "eval.tests.test_interactive_tmux.test_basic_navigation_keys_do_not_crash[l]",
+      "branch": "234d7fd8087e",
+      "status": "skipped",
+      "extra": {
+        "time": 0.0
+      }
+    },
+    {
+      "name": "eval.tests.test_interactive_tmux.test_basic_navigation_keys_do_not_crash[Right]",
+      "branch": "234d7fd8087e",
+      "status": "skipped",
+      "extra": {
+        "time": 0.0
+      }
+    },
+    {
+      "name": "eval.tests.test_interactive_tmux.test_basic_navigation_keys_do_not_crash[j]",
+      "branch": "234d7fd8087e",
+      "status": "skipped",
+      "extra": {
+        "time": 0.0
+      }
+    },
+    {
+      "name": "eval.tests.test_cli_snapshots.test_version_exact_snapshot",
+      "branch": "234d7fd8087e",
+      "status": "passed",
+      "extra": {
+        "time": 0.004
+      }
+    },
+    {
+      "name": "eval.tests.test_input_and_flags.test_flags_do_not_hang_in_stdin_mode[args2]",
+      "branch": "234d7fd8087e",
+      "status": "passed",
+      "extra": {
+        "time": 0.005
+      }
+    },
+    {
+      "name": "eval.tests.test_input_and_flags.test_flags_do_not_hang_in_stdin_mode[args0]",
+      "branch": "234d7fd8087e",
+      "status": "passed",
+      "extra": {
+        "time": 0.007
+      }
+    },
+    {
+      "name": "eval.tests.test_input_and_flags.test_echo_piped_data_exact_including_extra_newline",
+      "branch": "234d7fd8087e",
+      "status": "passed",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_input_and_flags.test_invalid_lines_reported_or_wouldblock",
+      "branch": "234d7fd8087e",
+      "status": "passed",
+      "extra": {
+        "time": 0.006
+      }
+    },
+    {
+      "name": "eval.tests.test_interactive_tmux.test_basic_navigation_keys_do_not_crash[g]",
+      "branch": "234d7fd8087e",
+      "status": "skipped",
+      "extra": {
+        "time": 0.0
+      }
+    },
+    {
+      "name": "eval.tests.test_interactive_tmux.test_basic_navigation_keys_do_not_crash[Down]",
+      "branch": "234d7fd8087e",
+      "status": "skipped",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_interactive_tmux.test_basic_navigation_keys_do_not_crash[Up]",
+      "branch": "234d7fd8087e",
+      "status": "skipped",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_interactive_tmux.test_basic_navigation_keys_do_not_crash[r]",
+      "branch": "234d7fd8087e",
+      "status": "skipped",
+      "extra": {
+        "time": 0.001
+      }
+    },
+    {
+      "name": "eval.tests.test_interactive_tmux.test_basic_navigation_keys_do_not_crash[G]",
+      "branch": "234d7fd8087e",
+      "status": "skipped",
+      "extra": {
+        "time": 0.002
+      }
+    },
+    {
+      "name": "eval.tests.test_interactive_tmux.test_tui_starts_and_quits_with_q",
+      "branch": "234d7fd8087e",
+      "status": "passed",
+      "extra": {
+        "time": 0.331
+      }
+    },
+    {
+      "name": "eval.tests.test_interactive_tmux.test_tui_quits_with_ctrl_c",
+      "branch": "234d7fd8087e",
+      "status": "passed",
+      "extra": {
+        "time": 0.326
+      }
+    },
+    {
+      "name": "eval.tests.test_tui_flamelens.test_launch_shows_flamegraph_header",
+      "branch": "735c208270ae",
+      "status": "passed",
+      "extra": {
+        "time": 0.353
+      }
+    },
+    {
+      "name": "eval.tests.test_tui_flamelens.test_tab_cycles_between_views",
+      "branch": "735c208270ae",
+      "status": "passed",
+      "extra": {
+        "time": 0.341
+      }
+    },
+    {
+      "name": "eval.tests.test_tui_flamelens.test_search_highlights_match_panel",
+      "branch": "735c208270ae",
+      "status": "passed",
+      "extra": {
+        "time": 0.344
+      }
+    },
+    {
+      "name": "eval.tests.test_tui_flamelens.test_n_jumps_selection_to_match",
+      "branch": "735c208270ae",
+      "status": "passed",
+      "extra": {
+        "time": 0.334
+      }
+    },
+    {
+      "name": "eval.tests.test_tui_flamelens.test_quit_exits_cleanly",
+      "branch": "735c208270ae",
+      "status": "passed",
+      "extra": {
+        "time": 1.262
+      }
+    },
+    {
+      "name": "eval.tests.test_externalized.test_ext_help_works",
+      "branch": "70f93ba05d76",
+      "status": "passed",
+      "extra": {
+        "time": 0.004
+      }
+    },
+    {
+      "name": "eval.tests.test_externalized.test_ext_version_works",
+      "branch": "70f93ba05d76",
+      "status": "passed",
+      "extra": {
+        "time": 0.01
+      }
+    },
+    {
+      "name": "eval.tests.test_externalized.test_ext_flame_test_simple_total_count_is_657",
+      "branch": "70f93ba05d76",
+      "status": "passed",
+      "extra": {
+        "time": 0.418
+      }
+    },
+    {
+      "name": "eval.tests.test_externalized.test_ext_flame_test_no_name_count_total_is_428",
+      "branch": "70f93ba05d76",
+      "status": "failure",
+      "extra": {
+        "time": 1.358
+      }
+    },
+    {
+      "name": "eval.tests.test_externalized.test_ext_flame_test_ignore_lines_starting_with_hash_parses",
+      "branch": "70f93ba05d76",
+      "status": "passed",
+      "extra": {
+        "time": 0.416
+      }
+    },
+    {
+      "name": "eval.tests.test_externalized.test_ext_flame_test_recursive_parses",
+      "branch": "70f93ba05d76",
+      "status": "passed",
+      "extra": {
+        "time": 0.581
+      }
+    },
+    {
+      "name": "eval.tests.test_externalized.test_ext_view_test_get_next_sibling_navigation_changes_rendered_selection",
+      "branch": "70f93ba05d76",
+      "status": "passed",
+      "extra": {
+        "time": 0.628
+      }
+    },
+    {
+      "name": "eval.tests.test_externalized.test_ext_view_test_get_previous_sibling_navigation_does_not_crash",
+      "branch": "70f93ba05d76",
+      "status": "passed",
+      "extra": {
+        "time": 0.618
+      }
+    },
+    {
+      "name": "eval.tests.test_externalized.test_ext_view_test_next_search_result_moves_to_level1_b",
+      "branch": "70f93ba05d76",
+      "status": "passed",
+      "extra": {
+        "time": 0.921
+      }
+    }
+  ],
+  "error_code": null,
+  "error_details": null,
+  "log": [],
+  "solution_branch": "submission",
+  "test_branches": [
+    "e2bdc309a3c0",
+    "2b31a0cff240",
+    "243a7e2e42de",
+    "f58c97c060f1",
+    "ecf1df4235cd",
+    "234d7fd8087e",
+    "735c208270ae",
+    "70f93ba05d76"
+  ],
+  "test_branch_errors": {},
+  "executable_hash": "478a78ef3b2f0ae95d075d2bcafb173fe74ba399d32eae1234e1256d76dba78c",
+  "warnings": []
+}
